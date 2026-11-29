@@ -1,18 +1,18 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "sources": {
   "caiso": {
    "events": 0,
-   "fetched_at": "2026-11-28T21:01:22+00:00",
+   "fetched_at": "2026-11-29T21:21:44+00:00",
    "new_content": true,
    "ok": true,
    "records": 2278,
-   "sha256": "7e879f691d5c3d6d4dc477a63863b76043268b4e0c865e84787c296be7055d35",
+   "sha256": "004c77b18f5cb6140d00cc9bfe65e7869d99f337a80fdeef6554d6c921ae97b9",
    "url": "http://www.caiso.com/PublishedDocuments/PublicQueueReport.xlsx"
   },
   "eia860m": {
    "events": 0,
-   "fetched_at": "2026-11-28T21:01:23+00:00",
+   "fetched_at": "2026-11-29T21:21:45+00:00",
    "new_content": false,
    "ok": true,
    "records": 39953,
@@ -21,7 +21,7 @@
   },
   "spp": {
    "events": 0,
-   "fetched_at": "2026-11-28T21:01:21+00:00",
+   "fetched_at": "2026-11-29T21:21:44+00:00",
    "new_content": false,
    "ok": true,
    "records": 1018,
