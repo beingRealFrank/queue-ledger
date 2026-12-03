@@ -666,3 +666,5 @@ date,event,iso,queue_id,record_type,project_name,developer,status,fuel,technolog
 2026-12-02,changed,CAISO,1322,generation,SOLAR STAR 3,,COMPLETED,Battery,Storage,24,CA,KERN,Whirlwind Substation 230kV,SCE,2016-05-02,,,,Completed Generation Projects,,,proposed_cod,2026-07-07,
 2026-12-02,changed,CAISO,1323,generation,SOLAR STAR 4,,COMPLETED,Battery,Storage,24,CA,KERN,Whirlwind Substation 230kV,SCE,2016-05-02,,,,Completed Generation Projects,,,status,ACTIVE,COMPLETED
 2026-12-02,changed,CAISO,1323,generation,SOLAR STAR 4,,COMPLETED,Battery,Storage,24,CA,KERN,Whirlwind Substation 230kV,SCE,2016-05-02,,,,Completed Generation Projects,,,proposed_cod,2026-07-07,
+2026-12-03,changed,SPP,GEN-2023-099,generation,,,IA FULLY EXECUTED/ON SCHEDULE,,Solar,300,KS,Jackson,Jeffery Energy Center 345 kV Substation,WERE,2023-10-02,2031-10-31,,,GenerateActiveCSV,,,status,IA PENDING,IA FULLY EXECUTED/ON SCHEDULE
+2026-12-03,changed,SPP,GEN-2023-099,generation,,,IA FULLY EXECUTED/ON SCHEDULE,,Solar,300,KS,Jackson,Jeffery Energy Center 345 kV Substation,WERE,2023-10-02,2031-10-31,,,GenerateActiveCSV,,,proposed_cod,2030-12-31,2031-10-31
