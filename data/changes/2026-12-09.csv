@@ -1,0 +1,5 @@
+date,event,iso,queue_id,record_type,project_name,developer,status,fuel,technology,mw,state,county,poi,utility,queue_date,proposed_cod,withdrawn_date,end_use,source_sheet,latitude,longitude,field,old,new
+2026-12-09,changed,SPP,GI-TC-2024-18,generation,,,IA PENDING,,Battery/Storage,100,CO,Montezuma County,Lost Canyon 115 Substation,TSGT,2024-05-29,2027-05-31,,,GenerateActiveCSV,,,status,FACILITY STUDY STAGE,IA PENDING
+2026-12-09,changed,SPP,GI-TC-2024-14,generation,,,IA PENDING,Solar/Storage,Hybrid,203,CO,Weld County,Greenhouse 230 Substation,TSGT,2023-05-31,2028-12-31,,,GenerateActiveCSV,,,mw,206.01,203
+2026-12-09,changed,SPP,GEN-2023-229,generation,,,IA FULLY EXECUTED/ON SUSPENSION,,Wind,230,OK,Caddo,Southwestern Power Station 138 kV Substation (SWS4),AEP,2023-10-02,2029-12-31,,,GenerateActiveCSV,,,status,IA FULLY EXECUTED/ON SCHEDULE,IA FULLY EXECUTED/ON SUSPENSION
+2026-12-09,changed,SPP,GEN-2017-234,generation,,,IA FULLY EXECUTED/ON SCHEDULE,,Wind,115,NE,Greeley,Spalding to North Loup 115kV,NPPD,2017-11-06,2028-07-01,,,GenerateActiveCSV,,,status,IA FULLY EXECUTED/ON SUSPENSION,IA FULLY EXECUTED/ON SCHEDULE

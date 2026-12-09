@@ -1,18 +1,18 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "sources": {
   "caiso": {
    "events": 0,
-   "fetched_at": "2026-12-08T03:02:05+00:00",
+   "fetched_at": "2026-12-09T00:10:12+00:00",
    "new_content": true,
    "ok": true,
    "records": 2278,
-   "sha256": "b3e423007309be3074c68bdfcf865871a7d65365423aedf2a692e28efe866a7d",
+   "sha256": "a2347f1c34c28bf0758a02537e655f39092da6f84ba745124c031cf9bd49c7c3",
    "url": "http://www.caiso.com/PublishedDocuments/PublicQueueReport.xlsx"
   },
   "eia860m": {
    "events": 0,
-   "fetched_at": "2026-12-08T03:02:06+00:00",
+   "fetched_at": "2026-12-09T00:10:13+00:00",
    "new_content": false,
    "ok": true,
    "records": 39953,
@@ -20,12 +20,12 @@
    "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
   },
   "spp": {
-   "events": 0,
-   "fetched_at": "2026-12-08T03:02:04+00:00",
+   "events": 4,
+   "fetched_at": "2026-12-09T00:10:11+00:00",
    "new_content": true,
    "ok": true,
    "records": 1018,
-   "sha256": "f82d0339745a56d1a0e0595356f3fe4322982b66f19b660c005da30e559ea0d7",
+   "sha256": "503741c0027a78b8bfbb92bf82727f1ddb22df95ce2e41099b469883d399d09f",
    "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV"
   }
  }
