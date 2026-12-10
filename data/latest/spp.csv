@@ -585,7 +585,7 @@ SPP,GEN-2017-092,generation,,,IA FULLY EXECUTED/ON SCHEDULE,,Solar,200,OK,Muskog
 SPP,GEN-2017-086,generation,,,IA FULLY EXECUTED/ON SCHEDULE,,Wind,150,KS,Harper County,Viola 345kV,WERE,2017-05-25,2025-07-23,,,GenerateActiveCSV,,
 SPP,GEN-2017-082,generation,,,IA FULLY EXECUTED/COMMERCIAL OPERATION,,Wind,149.4,MO,Barton/Jasper Counties,Asbury Plant 161 kV,EDE,2017-05-31,2020-12-31,,,GenerateActiveCSV,,
 SPP,GEN-2017-077,generation,,,IA FULLY EXECUTED/COMMERCIAL OPERATION,,Solar,124.7,OK,Mayes County,Explorer Claremore Tap COOYYAH4,AEP,2017-05-28,2026-05-06,,,GenerateActiveCSV,,
-SPP,GEN-2017-075,generation,,,IA FULLY EXECUTED/ON SCHEDULE,,Solar,200,OK,Johnston County,Hugo-Sunnyside 345 kV,OGE,2017-05-28,2026-12-01,,,GenerateActiveCSV,,
+SPP,GEN-2017-075,generation,,,IA FULLY EXECUTED/ON SCHEDULE,,Solar,200,OK,Johnston County,Hugo-Sunnyside 345 kV,OGE,2017-05-28,2026-12-31,,,GenerateActiveCSV,,
 SPP,GEN-2017-074,generation,,,IA FULLY EXECUTED/COMMERCIAL OPERATION,,Solar,72.5,OK,Mayes County,Pryor Junction 138kV sub,AEP,2017-05-28,2026-08-03,,,GenerateActiveCSV,,
 SPP,GEN-2017-073,generation,,,IA FULLY EXECUTED/COMMERCIAL OPERATION,,Solar,72.5,OK,Mayes County,Dry Gulch 161kV sub,GRDA,2017-05-28,2026-08-02,,,GenerateActiveCSV,,
 SPP,GEN-2017-072,generation,,,IA FULLY EXECUTED/ON SCHEDULE,,Solar,52.2,OK,Payne County,Greenwood 138kV sub,OGE,2017-05-28,2027-08-01,,,GenerateActiveCSV,,
