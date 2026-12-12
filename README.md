@@ -1,5 +1,7 @@
 # Queue Ledger
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=us-power-plants-under-construction)
+
 A point-in-time archive of US power-project pipelines, with a change log and SHA-256 provenance for every source file.
 Site: https://beingrealfrank.github.io/queue-ledger/
 
