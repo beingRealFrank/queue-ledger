@@ -1,0 +1,2 @@
+date,event,iso,queue_id,record_type,project_name,developer,status,fuel,technology,mw,state,county,poi,utility,queue_date,proposed_cod,withdrawn_date,end_use,source_sheet,latitude,longitude,field,old,new
+2026-12-12,changed,SPP,GEN-2025-SR7,generation,,,IA FULLY EXECUTED/ON SCHEDULE,,Battery/Storage,102,OK,Texas County,Sooner 115kV Station,SPS,2025-05-30,2027-07-31,,,GenerateActiveCSV,,,poi,Guymon South 115kV Station,Sooner 115kV Station

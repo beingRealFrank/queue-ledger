@@ -42350,7 +42350,7 @@ SPP,GEN-2026-PR1,generation,,,SPECIAL STUDY,,Wind,52.63,TX,Garfield County,Beave
 SPP,GEN-2026-GR1,generation,,,SPECIAL STUDY,,Thermal,97.844,KS,Garden City,Clifton,SUNC,2026-09-09,2028-06-01,,,GenerateActiveCSV,,
 SPP,GEN-2025-SR9,generation,,,IA PENDING,,Thermal,400,OK,Fort Gibson,Muskogee 345 KV Substation,OG&E,2025-05-31,2029-12-01,,,GenerateActiveCSV,,
 SPP,GEN-2025-SR8,generation,,,IA FULLY EXECUTED/ON SCHEDULE,,Battery/Storage,219.96,OK,Morrison,White Tail 345kV Substation,OG&E,2025-05-30,2026-12-28,,,GenerateActiveCSV,,
-SPP,GEN-2025-SR7,generation,,,IA FULLY EXECUTED/ON SCHEDULE,,Battery/Storage,102,OK,Fort Gibson,Guymon South 115kV Station,SPS,2025-05-30,2027-07-31,,,GenerateActiveCSV,,
+SPP,GEN-2025-SR7,generation,,,IA FULLY EXECUTED/ON SCHEDULE,,Battery/Storage,102,OK,Texas County,Sooner 115kV Station,SPS,2025-05-30,2027-07-31,,,GenerateActiveCSV,,
 SPP,GEN-2025-SR6,generation,,,IA FULLY EXECUTED/ON SCHEDULE,,Battery/Storage,200,OK,Minco,Minco 345kV Substation,OG&E,2025-06-04,2027-11-30,,,GenerateActiveCSV,,
 SPP,GEN-2025-SR5,generation,,,IA PENDING,,Battery/Storage,40,NE,Lancaster County,Monolith 115 kV Substation,NPPD,2025-05-22,2026-11-20,,,GenerateActiveCSV,,
 SPP,GEN-2025-SR4,generation,,,IA FULLY EXECUTED/ON SCHEDULE,,Battery/Storage,150,KS,Kinsley,Great Bend-Spearville 230kV line,SUNC,2025-08-18,2028-12-01,,,GenerateActiveCSV,,
