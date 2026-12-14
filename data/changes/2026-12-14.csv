@@ -1,0 +1,4 @@
+date,event,iso,queue_id,record_type,project_name,developer,status,fuel,technology,mw,state,county,poi,utility,queue_date,proposed_cod,withdrawn_date,end_use,source_sheet,latitude,longitude,field,old,new
+2026-12-14,changed,SPP,2025-G1,generation,,,DISIS PHASE TWO,Solar/Storage,Hybrid,250,CO,"Weld County,",Ault 345 station,WAPA,2025-01-14,,,,GenerateActiveCSV,,,status,FACILITY STUDY STAGE,DISIS PHASE TWO
+2026-12-14,changed,SPP,2019-G3,generation,,,IA FULLY EXECUTED/ON SUSPENSION,Photovoltaic,Solar,150,CO,Weld County,Ault 345-,WAPA,2018-12-12,,,,GenerateActiveCSV,,,status,IA FULLY EXECUTED/ON SCHEDULE,IA FULLY EXECUTED/ON SUSPENSION
+2026-12-14,changed,SPP,2019-G2,generation,,,IA FULLY EXECUTED/ON SUSPENSION,Wind,Wind,252,WY,Albany County,Craig - Ault 345-,WAPA,2018-11-07,,,,GenerateActiveCSV,,,status,IA FULLY EXECUTED/ON SCHEDULE,IA FULLY EXECUTED/ON SUSPENSION
