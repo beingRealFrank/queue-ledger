@@ -65,6 +65,7 @@ SPP,GEN-2026-SR8,generation,,,FACILITY STUDY STAGE,,Battery/Storage,500,OK,Elgin
 SPP,GEN-2026-SR7,generation,,,IA PENDING,,Battery/Storage,150,ND,South Heart,Daglum 230kV Switching Station,BEPC,2026-01-21,2028-12-31,,,GenerateActiveCSV,,
 SPP,GEN-2026-SR6,generation,,,IA PENDING,,Battery/Storage,150,ND,South Heart,Daglum 230kV Switching Station,BEPC,2026-01-22,2028-12-31,,,GenerateActiveCSV,,
 SPP,GEN-2026-SR5,generation,,,SPECIAL STUDY,,Battery/Storage,200,KS,Wellington,Sumner 138kV,WERE,2026-01-20,2027-12-01,,,GenerateActiveCSV,,
+SPP,GEN-2026-SR41,generation,,,SPECIAL STUDY,,Battery/Storage,200,NM,Roosevelt,Roosevelt 230kV Substation,SPS,2026-10-23,2028-10-01,,,GenerateActiveCSV,,
 SPP,GEN-2026-SR40,generation,,,SPECIAL STUDY,,Battery/Storage,180,NE,Saline,Tobias 345kV Substation,NPPD,2026-08-13,2028-12-29,,,GenerateActiveCSV,,
 SPP,GEN-2026-SR4,generation,,,SPECIAL STUDY,,Battery/Storage,400,OK,Oktaha,Canadian River-Muskogee and Muskogee-Seminole 345kV,OG&E,2025-11-17,2027-12-31,,,GenerateActiveCSV,,
 SPP,GEN-2026-SR39,generation,,,SPECIAL STUDY,,Battery/Storage,108.98,MO,Jasper County,Asbury 161 kV,EDE,2026-10-19,2028-12-01,,,GenerateActiveCSV,,

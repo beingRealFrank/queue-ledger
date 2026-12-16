@@ -1,5 +1,4 @@
 date,event,iso,queue_id,record_type,project_name,developer,status,fuel,technology,mw,state,county,poi,utility,queue_date,proposed_cod,withdrawn_date,end_use,source_sheet,latitude,longitude,field,old,new
-2026-12-16,changed,SPP,GEN-2016-121,generation,,,IA FULLY EXECUTED/COMMERCIAL OPERATION,,Solar,110,NM,Lea,Roadrunner 115kV,SPS,2016-11-22,2026-12-08,,,GenerateActiveCSV,,,status,IA FULLY EXECUTED/ON SCHEDULE,IA FULLY EXECUTED/COMMERCIAL OPERATION
-2026-12-16,changed,SPP,GEN-2016-121,generation,,,IA FULLY EXECUTED/COMMERCIAL OPERATION,,Solar,110,NM,Lea,Roadrunner 115kV,SPS,2016-11-22,2026-12-08,,,GenerateActiveCSV,,,proposed_cod,2026-12-31,2026-12-08
-2026-12-16,removed_from_report,SPP,GEN-2026-PR15,generation,,,SPECIAL STUDY,,Wind,31.36,OK,Custer County,Clinton Junction-Weatherford Southeast 138kVClinton Junction-Weatherford Southeast 138kVClinton Junction-Weatherford Southeast 138kV,AEP,2026-02-28,2028-12-01,,,GenerateActiveCSV,,,,,
-2026-12-16,removed_from_report,SPP,GEN-2026-PR14,generation,,,SPECIAL STUDY,,Battery/Storage,43.99,OK,Pawnee County,Sooner - Cleveland 345kV,OGE,2026-02-28,2026-12-01,,,GenerateActiveCSV,,,,,
+2026-12-16,new,SPP,GEN-2026-SR41,generation,,,SPECIAL STUDY,,Battery/Storage,200,NM,Roosevelt,Roosevelt 230kV Substation,SPS,2026-10-23,2028-10-01,,,GenerateActiveCSV,,,,,
+2026-12-16,changed,CAISO,2101,generation,WESTON STORAGE,,WITHDRAWN,Battery,Storage,200,CA,SAN BERNARDINO,Kramer Substation 230 kV,SCE,2021-04-15,2031-03-26,2026-12-14,,Withdrawn Generation Projects,,,status,ACTIVE,WITHDRAWN
+2026-12-16,changed,CAISO,2101,generation,WESTON STORAGE,,WITHDRAWN,Battery,Storage,200,CA,SAN BERNARDINO,Kramer Substation 230 kV,SCE,2021-04-15,2031-03-26,2026-12-14,,Withdrawn Generation Projects,,,withdrawn_date,,2026-12-14
