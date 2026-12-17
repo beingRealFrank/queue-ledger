@@ -42607,7 +42607,7 @@ SPP,GEN-2022-139,generation,,,IA PENDING,,Battery/Storage,300,TX,Harrison,Pirkey
 SPP,GEN-2022-136,generation,,,IA FULLY EXECUTED/ON SCHEDULE,,Battery/Storage,180,OK,Bryan,Colbert 138 kV Substation,WFEC,2023-02-21,2029-11-15,,,GenerateActiveCSV,,
 SPP,GEN-2022-130,generation,,,IA FULLY EXECUTED/ON SCHEDULE,,Battery/Storage,200,AR,Sebastian,Battlefield BESS 161kV,OGE,2023-02-21,2030-12-31,,,GenerateActiveCSV,,
 SPP,GEN-2022-111,generation,,,IA FULLY EXECUTED/ON SCHEDULE,Solar/Storage,Hybrid,150,TX,Marion,Wilkes 345 kV Substation,AEP,2023-02-10,2029-05-01,,,GenerateActiveCSV,,
-SPP,GEN-2022-104,generation,,,IA FULLY EXECUTED/ON SCHEDULE,,Solar,113.078,OK,Bryan,Brown - South Coleman Junction 138kV line,WFEC,2023-01-26,2029-04-08,,,GenerateActiveCSV,,
+SPP,GEN-2022-104,generation,,,IA FULLY EXECUTED/ON SCHEDULE,,Solar,113.078,OK,Bryan,Brown - South Coleman Junction 138kV line,WFEC,2023-01-26,2029-11-01,,,GenerateActiveCSV,,
 SPP,GEN-2022-102,generation,,,IA FULLY EXECUTED/ON SCHEDULE,,Battery/Storage,100,MO,Clay,Liberty West 161 kV,KCPL,2023-01-06,2027-01-01,,,GenerateActiveCSV,,
 SPP,GEN-2022-100,generation,,,IA FULLY EXECUTED/ON SCHEDULE,Solar/Storage,Hybrid,80,MO,Cooper,Overton - Sedalia East 161 kV Substation,KCPL,2023-03-24,2029-04-28,,,GenerateActiveCSV,,
 SPP,GEN-2022-098,generation,,,IA FULLY EXECUTED/ON SCHEDULE,,Solar,200,OK,Johnston,Bison 345kV Substation,OGE,2022-12-06,2029-05-01,,,GenerateActiveCSV,,

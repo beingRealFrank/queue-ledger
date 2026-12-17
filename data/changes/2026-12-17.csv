@@ -1,0 +1,2 @@
+date,event,iso,queue_id,record_type,project_name,developer,status,fuel,technology,mw,state,county,poi,utility,queue_date,proposed_cod,withdrawn_date,end_use,source_sheet,latitude,longitude,field,old,new
+2026-12-17,changed,SPP,GEN-2022-104,generation,,,IA FULLY EXECUTED/ON SCHEDULE,,Solar,113.078,OK,Bryan,Brown - South Coleman Junction 138kV line,WFEC,2023-01-26,2029-11-01,,,GenerateActiveCSV,,,proposed_cod,2029-04-08,2029-11-01
