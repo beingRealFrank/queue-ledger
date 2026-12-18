@@ -355,6 +355,60 @@ page(f"What is in the US power-plant pipeline: EIA-860M, {release}",
 urls.append("findings.html")
 print("extra pages:", combo, "state-technology + largest + findings")
 
+# Monthly EIA-860M change report from data/changes/<date>.csv (days with EIA events).
+import csv as _csv, glob as _glob
+os.makedirs(os.path.join(DOCS, "changes"), exist_ok=True)
+_idx = []
+def _ym(d):
+    return d[:7]
+for fp in sorted(_glob.glob(os.path.join(DATA, "changes", "20??-??-??.csv"))):
+    day = os.path.basename(fp)[:-4]
+    ev = [x for x in _csv.DictReader(open(fp)) if x["iso"] == "EIA-860M"]
+    if not ev:
+        continue
+    new = [x for x in ev if x["event"] == "new"]
+    rem = [x for x in ev if x["event"] == "removed_from_report"]
+    ch = [x for x in ev if x["event"] == "changed"]
+    def fm(x):
+        try: return float(x["mw"] or 0)
+        except ValueError: return 0.0
+    def sd(f): return [x for x in ch if x["field"] == f]
+    slip = [x for x in sd("proposed_cod") if x["old"] and x["new"] and x["new"] > x["old"]]
+    pull = [x for x in sd("proposed_cod") if x["old"] and x["new"] and x["new"] < x["old"]]
+    bys = {}
+    for x in new:
+        b = bys.setdefault(x["state"], [0, 0.0]); b[0] += 1; b[1] += fm(x)
+    srows = "".join(f"<tr><td><a href=\"../state/{s_}.html\">{e(STATES.get(s_, s_))}</a></td><td class=n>{c}</td><td class=n data-v=\"{m_}\">{fmt_mw(m_)}</td></tr>"
+                    for s_, (c, m_) in sorted(bys.items(), key=lambda kv: -kv[1][1]))
+    trs = "".join(f"<tr><td>{e(x['project_name'])}</td><td>{e(x['developer'])}</td><td>{e(x['technology'])}</td><td>{e(STATES.get(x['state'], x['state']))}</td><td class=n data-v=\"{fm(x)}\">{fmt_mw(fm(x))}</td><td>{e(x['proposed_cod'])}</td></tr>"
+                  for x in sorted(new, key=fm, reverse=True)[:25])
+    rtrs = "".join(f"<tr><td>{e(x['project_name'])}</td><td>{e(x['developer'])}</td><td>{e(x['technology'])}</td><td>{e(STATES.get(x['state'], x['state']))}</td><td class=n>{fmt_mw(fm(x))}</td></tr>"
+                   for x in sorted(rem, key=fm, reverse=True)[:25])
+    st = sd("status")
+    title = f"New US power projects in the EIA-860M queue, {day}: {len(new)} added, {len(rem)} dropped"
+    body = (f"<h1>What changed in the US power-plant pipeline, {e(day)}</h1>"
+            f"<p class=sub>Diff of the two latest EIA Form EIA-860M files archived by Queue Ledger. "
+            f"<a href=\"../findings.html\">Pipeline overview</a> · <a href=\"../largest.html\">100 largest</a></p>"
+            f"<div class=tiles><div class=tile><b>{len(new)}</b>new projects, {fmt_mw(sum(fm(x) for x in new))} MW</div>"
+            f"<div class=tile><b>{len(rem)}</b>dropped from the report</div>"
+            f"<div class=tile><b>{len(slip)}</b>operating dates pushed later</div>"
+            f"<div class=tile><b>{len(pull)}</b>operating dates pulled earlier</div>"
+            f"<div class=tile><b>{len(st)}</b>status changes</div></div>"
+            f"<h2>New projects by state</h2><table class=sort><tr><th>State</th><th class=n>Projects</th><th class=n>MW</th></tr>{srows}</table>"
+            f"<h2>Largest new projects</h2><table class=sort><tr><th>Project</th><th>Owner</th><th>Technology</th><th>State</th><th class=n>MW</th><th>Planned operation</th></tr>{trs}</table>"
+            f"<h2>Dropped from the report</h2><p class=muted>Absent from the newer file: canceled, withdrawn, or moved to operating.</p>"
+            f"<table class=sort><tr><th>Project</th><th>Owner</th><th>Technology</th><th>State</th><th class=n>MW</th></tr>{rtrs}</table>"
+            f"<p class=muted>Source: <a href=\"https://www.eia.gov/electricity/data/eia860m/\">EIA-860M</a>, public domain. Event rows: "
+            f"<a href=\"https://github.com/beingRealFrank/queue-ledger/blob/main/data/changes/{day}.csv\">data/changes/{day}.csv</a>.</p>")
+    page(title, f"{len(new)} new US power projects ({fmt_mw(sum(fm(x) for x in new))} MW) entered EIA-860M, {len(rem)} dropped, {len(slip)} delayed. By state.",
+         body, {"@context": "https://schema.org", "@type": "Article", "headline": title, "author": {"@type": "Person", "name": "Frank Gilroy"},
+                "datePublished": day, "mainEntityOfPage": f"{SITE}changes/{day}.html"}, f"changes/{day}.html")
+    _idx.append((day, len(new), len(rem), sum(fm(x) for x in new)))
+if _idx:
+    lis = "".join(f"<li><a href=\"{d}.html\">{d}</a>: {n} new ({fmt_mw(m_)} MW), {r_} dropped</li>" for d, n, r_, m_ in reversed(_idx))
+    page("EIA-860M monthly change reports", "Monthly diffs of the US planned power-plant pipeline.",
+         f"<h1>EIA-860M monthly change reports</h1><ul>{lis}</ul>", {"@context": "https://schema.org", "@type": "CollectionPage", "name": "EIA-860M monthly change reports"}, "changes/index.html")
+
 # Sitemap: index, state pages, and any monthly change pages already built.
 for fn in sorted(os.listdir(os.path.join(DOCS, "changes"))) if os.path.isdir(os.path.join(DOCS, "changes")) else []:
     if fn.endswith(".html"):
