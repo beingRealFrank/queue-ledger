@@ -42771,7 +42771,7 @@ SPP,GEN-2017-234,generation,,,IA FULLY EXECUTED/ON SCHEDULE,,Wind,115,NE,Greeley
 SPP,GEN-2017-233,generation,,,IA FULLY EXECUTED/ON SCHEDULE,,Wind,215,OK,Grady,Minco 345kV,OGE,2017-11-28,2027-12-31,,,GenerateActiveCSV,,
 SPP,GEN-2017-232,generation,,,IA FULLY EXECUTED/COMMERCIAL OPERATION,,Solar,52.2,OK,Bryan County,Brown 138kV Substation,OGE,2017-11-28,2026-03-24,,,GenerateActiveCSV,,
 SPP,GEN-2017-231,generation,,,IA FULLY EXECUTED/ON SCHEDULE,,Solar,72.5,AR,Franklin County,Branch 161kV Substation,OGE,2017-11-28,2027-09-01,,,GenerateActiveCSV,,
-SPP,GEN-2017-230,generation,,,IA FULLY EXECUTED/ON SCHEDULE,,Solar,72.5,OK,Lincoln County,Tryon 138kV Substation,OGE,2017-11-28,2028-05-01,,,GenerateActiveCSV,,
+SPP,GEN-2017-230,generation,,,IA FULLY EXECUTED/ON SCHEDULE,,Solar,72.5,OK,Lincoln County,Tryon 138kV Substation,OGE,2017-11-28,2028-11-01,,,GenerateActiveCSV,,
 SPP,GEN-2017-227,generation,,,IA FULLY EXECUTED/ON SCHEDULE,,Battery/Storage,201.6,KS,Sedwick County,Gordon Evans 138kV Substation,WERE,2017-11-30,2030-05-15,,,GenerateActiveCSV,,
 SPP,GEN-2017-226,generation,,,IA FULLY EXECUTED/ON SCHEDULE,,Solar,201.6,KS,Sedgwick County,Gordon Evans 138kV Substation,WERE,2017-11-30,2030-05-15,,,GenerateActiveCSV,,
 SPP,GEN-2017-222,generation,,,IA FULLY EXECUTED/ON SCHEDULE,,Wind,180,IA,Denison,Denison 230kV Substation,WAPA,2017-11-30,2027-10-15,,,GenerateActiveCSV,,

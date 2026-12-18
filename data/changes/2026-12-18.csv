@@ -1,0 +1,2 @@
+date,event,iso,queue_id,record_type,project_name,developer,status,fuel,technology,mw,state,county,poi,utility,queue_date,proposed_cod,withdrawn_date,end_use,source_sheet,latitude,longitude,field,old,new
+2026-12-18,changed,SPP,GEN-2017-230,generation,,,IA FULLY EXECUTED/ON SCHEDULE,,Solar,72.5,OK,Lincoln County,Tryon 138kV Substation,OGE,2017-11-28,2028-11-01,,,GenerateActiveCSV,,,proposed_cod,2028-05-01,2028-11-01

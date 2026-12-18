@@ -1,18 +1,18 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "sources": {
   "caiso": {
    "events": 0,
-   "fetched_at": "2026-12-17T18:29:42+00:00",
+   "fetched_at": "2026-12-18T18:11:26+00:00",
    "new_content": true,
    "ok": true,
    "records": 2278,
-   "sha256": "99e8a751171aa7cbb1b7bc18caa0f6eba7eb45237e7ff1531a8d968f14e6ca46",
+   "sha256": "6304cd13ec8690ba119d8bfe9a69f7f71e7b54b59a02da6dff478b95971f9d33",
    "url": "http://www.caiso.com/PublishedDocuments/PublicQueueReport.xlsx"
   },
   "eia860m": {
    "events": 0,
-   "fetched_at": "2026-12-17T18:29:43+00:00",
+   "fetched_at": "2026-12-18T18:11:27+00:00",
    "new_content": false,
    "ok": true,
    "records": 39953,
@@ -21,11 +21,11 @@
   },
   "spp": {
    "events": 1,
-   "fetched_at": "2026-12-17T18:29:42+00:00",
+   "fetched_at": "2026-12-18T18:11:26+00:00",
    "new_content": true,
    "ok": true,
    "records": 1018,
-   "sha256": "351697defb7037a901ed9f0badeba6530514dbdda718bcef678357b893c7d3cb",
+   "sha256": "bd68466864c79dca72152cd475fc603521fe4441cade8d39bcf47cea2ff8ceef",
    "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV"
   }
  }
