@@ -378,7 +378,7 @@ for fp in sorted(_glob.glob(os.path.join(DATA, "changes", "20??-??-??.csv"))):
     bys = {}
     for x in new:
         b = bys.setdefault(x["state"], [0, 0.0]); b[0] += 1; b[1] += fm(x)
-    srows = "".join(f"<tr><td><a href=\"../state/{s_}.html\">{e(STATES.get(s_, s_))}</a></td><td class=n>{c}</td><td class=n data-v=\"{m_}\">{fmt_mw(m_)}</td></tr>"
+    srows = "".join(f"<tr><td><a href=\"{day}-{s_}.html\">{e(STATES.get(s_, s_))}</a></td><td class=n>{c}</td><td class=n data-v=\"{m_}\">{fmt_mw(m_)}</td></tr>"
                     for s_, (c, m_) in sorted(bys.items(), key=lambda kv: -kv[1][1]))
     trs = "".join(f"<tr><td>{e(x['project_name'])}</td><td>{e(x['developer'])}</td><td>{e(x['technology'])}</td><td>{e(STATES.get(x['state'], x['state']))}</td><td class=n data-v=\"{fm(x)}\">{fmt_mw(fm(x))}</td><td>{e(x['proposed_cod'])}</td></tr>"
                   for x in sorted(new, key=fm, reverse=True)[:25])
@@ -403,6 +403,22 @@ for fp in sorted(_glob.glob(os.path.join(DATA, "changes", "20??-??-??.csv"))):
     page(title, f"{len(new)} new US power projects ({fmt_mw(sum(fm(x) for x in new))} MW) entered EIA-860M, {len(rem)} dropped, {len(slip)} delayed. By state.",
          body, {"@context": "https://schema.org", "@type": "Article", "headline": title, "author": {"@type": "Person", "name": "Frank Gilroy"},
                 "datePublished": day, "mainEntityOfPage": f"{SITE}changes/{day}.html"}, f"changes/{day}.html")
+    for st_ in sorted({x["state"] for x in new + rem if x["state"]}):
+        sn = [x for x in new if x["state"] == st_]; sr = [x for x in rem if x["state"] == st_]
+        sl_ = [x for x in slip if x["state"] == st_]; sname = STATES.get(st_, st_)
+        def _row(x): return f"<tr><td>{e(x['project_name'])}</td><td>{e(x['developer'])}</td><td>{e(x['technology'])}</td><td>{e(x['county'])}</td><td class=n data-v=\"{fm(x)}\">{fmt_mw(fm(x))}</td><td>{e(x['proposed_cod'])}</td></tr>"
+        hdr = "<tr><th>Project</th><th>Owner</th><th>Technology</th><th>County</th><th class=n>MW</th><th>Planned operation</th></tr>"
+        t2 = f"New power projects in {sname}, EIA-860M {day}: {len(sn)} added, {len(sr)} dropped"
+        b2 = (f"<h1>{e(sname)}: what changed in the planned power-plant pipeline, {e(day)}</h1>"
+              f"<p class=sub>{len(sn)} new projects ({fmt_mw(sum(fm(x) for x in sn))} MW), {len(sr)} dropped, {len(sl_)} operating dates pushed later. "
+              f"<a href=\"{day}.html\">All states</a> · <a href=\"../state/{st_}.html\">All planned projects in {e(sname)}</a></p>"
+              + (f"<h2>New</h2><table class=sort>{hdr}{''.join(_row(x) for x in sorted(sn, key=fm, reverse=True))}</table>" if sn else "")
+              + (f"<h2>Dropped from the report</h2><table class=sort>{hdr}{''.join(_row(x) for x in sorted(sr, key=fm, reverse=True))}</table>" if sr else "")
+              + f"<p class=muted>Source: <a href=\"https://www.eia.gov/electricity/data/eia860m/\">EIA-860M</a>, public domain.</p>")
+        page(t2, f"{len(sn)} new and {len(sr)} dropped planned power projects in {sname} in the {day} EIA-860M update, with owner, county, MW.", b2,
+             {"@context": "https://schema.org", "@type": "Article", "headline": t2, "author": {"@type": "Person", "name": "Frank Gilroy"}, "datePublished": day,
+              "mainEntityOfPage": f"{SITE}changes/{day}-{st_}.html"}, f"changes/{day}-{st_}.html")
+        urls.append(f"changes/{day}-{st_}.html")
     _idx.append((day, len(new), len(rem), sum(fm(x) for x in new)))
 if _idx:
     lis = "".join(f"<li><a href=\"{d}.html\">{d}</a>: {n} new ({fmt_mw(m_)} MW), {r_} dropped</li>" for d, n, r_, m_ in reversed(_idx))
@@ -412,7 +428,8 @@ if _idx:
 # Sitemap: index, state pages, and any monthly change pages already built.
 for fn in sorted(os.listdir(os.path.join(DOCS, "changes"))) if os.path.isdir(os.path.join(DOCS, "changes")) else []:
     if fn.endswith(".html"):
-        urls.append(f"changes/{fn}" if fn != "index.html" else "changes/")
+        u_ = f"changes/{fn}" if fn != "index.html" else "changes/"
+        if u_ not in urls: urls.append(u_)
 sm = "\n" + "\n".join(f"<url><loc>{SITE}{u}</loc><lastmod>{today}</lastmod></url>" for u in urls) + "\n"
 with open(os.path.join(DOCS, "sitemap.xml"), "w") as f:
     f.write(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>')
