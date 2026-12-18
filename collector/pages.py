@@ -345,7 +345,7 @@ fbody = (f"<h1>What is in the US power-plant pipeline: EIA-860M, {e(release)}</h
          f"<h2>By technology</h2><ul>{li_t}</ul><h2>Top states by planned MW</h2><ul>{li_s}</ul>"
          f"<h2>By planned operating year</h2><ul>{li_y}</ul>"
          f"<p>Details: <a href=\"technology/\">by technology</a>, <a href=\"state/\">by state</a>, "
-         f"<a href=\"largest.html\">the 100 largest</a>. Queue Ledger keeps every monthly release, so the next report will show "
+         f"<a href=\"largest.html\">the 100 largest</a>, <a href=\"changes/\">monthly change reports</a>. Queue Ledger keeps every monthly release, so the next report will show "
          f"what slipped, what was canceled and what is new.</p>")
 fld = {"@context": "https://schema.org", "@type": "Article", "headline": f"What is in the US power-plant pipeline: EIA-860M, {release}",
        "author": {"@type": "Person", "name": "Frank Gilroy"}, "datePublished": today, "mainEntityOfPage": f"{SITE}findings.html"}
