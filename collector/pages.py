@@ -345,7 +345,7 @@ fbody = (f"<h1>What is in the US power-plant pipeline: EIA-860M, {e(release)}</h
          f"<h2>By technology</h2><ul>{li_t}</ul><h2>Top states by planned MW</h2><ul>{li_s}</ul>"
          f"<h2>By planned operating year</h2><ul>{li_y}</ul>"
          f"<p>Details: <a href=\"technology/\">by technology</a>, <a href=\"state/\">by state</a>, "
-         f"<a href=\"largest.html\">the 100 largest</a>, <a href=\"changes/\">monthly change reports</a>, <a href=\"delayed.html\">delayed projects</a>, <a href=\"eia-860m-status-codes.html\">status codes explained</a>. Queue Ledger keeps every monthly release, so the next report will show "
+         f"<a href=\"largest.html\">the 100 largest</a>, <a href=\"changes/\">monthly change reports</a>, <a href=\"delayed.html\">delayed projects</a>, <a href=\"county/\">top counties</a>, <a href=\"eia-860m-status-codes.html\">status codes explained</a>. Queue Ledger keeps every monthly release, so the next report will show "
          f"what slipped, what was canceled and what is new.</p>")
 fld = {"@context": "https://schema.org", "@type": "Article", "headline": f"What is in the US power-plant pipeline: EIA-860M, {release}",
        "author": {"@type": "Person", "name": "Frank Gilroy"}, "datePublished": today, "mainEntityOfPage": f"{SITE}findings.html"}
@@ -446,6 +446,33 @@ if _idx:
     lis = "".join(f"<li><a href=\"{d}.html\">{d}</a>: {n} new ({fmt_mw(m_)} MW), {r_} dropped</li>" for d, n, r_, m_ in reversed(_idx))
     page("EIA-860M monthly change reports", "Monthly diffs of the US planned power-plant pipeline.",
          f"<h1>EIA-860M monthly change reports</h1><ul>{lis}</ul>", {"@context": "https://schema.org", "@type": "CollectionPage", "name": "EIA-860M monthly change reports"}, "changes/index.html")
+
+# County pages for the 150 counties with the most planned MW.
+_cty = defaultdict(list)
+for r in rows:
+    if r["state"] in STATES and r["county"]:
+        _cty[(r["state"], r["county"])].append(r)
+_top_c = sorted(_cty.items(), key=lambda kv: -sum(mw(r) for r in kv[1]))[:150]
+_clinks = []
+for (st_, cn_), rs in _top_c:
+    cs = f"{st_.lower()}-{slug(cn_)}"
+    tot_ = sum(mw(r) for r in rs); sname = STATES.get(st_, st_)
+    ttl = f"Planned power plants in {cn_} County, {sname}: {len(rs)} projects, {fmt_mw(tot_)} MW (EIA-860M)"
+    trs_ = "".join(f"<tr><td>{e(r['project_name'])}</td><td>{e(r['developer'])}</td><td>{e(r['technology'])}</td><td class=n data-v=\"{mw(r)}\">{fmt_mw(mw(r))}</td>"
+                   f"<td>{e(STATUS_LABEL.get(code(r), r['status']))}</td><td>{e(r['proposed_cod'])}</td></tr>" for r in sorted(rs, key=mw, reverse=True))
+    page(ttl, f"{len(rs)} planned power projects in {cn_} County, {sname}, {fmt_mw(tot_)} MW: owner, technology, status and planned operating month.",
+         f"<h1>Planned power plants in {e(cn_)} County, {e(sname)}</h1><p class=sub>{len(rs)} projects, {fmt_mw(tot_)} MW, EIA-860M {e(release)} release. "
+         f"<a href=\"../state/{st_}.html\">All of {e(sname)}</a> · <a href=\"index.html\">Top counties</a></p>"
+         f"<table class=sort><tr><th>Project</th><th>Owner</th><th>Technology</th><th class=n>MW</th><th>Status</th><th>Planned operation</th></tr>{trs_}</table>",
+         {"@context": "https://schema.org", "@type": "Dataset", "name": ttl, "description": f"Planned generators in {cn_} County, {sname}, from EIA Form EIA-860M.",
+          "url": f"{SITE}county/{cs}.html", "license": "https://creativecommons.org/publicdomain/zero/1.0/", "creator": {"@type": "Person", "name": "Frank Gilroy"},
+          "isBasedOn": "https://www.eia.gov/electricity/data/eia860m/"}, f"county/{cs}.html")
+    urls.append(f"county/{cs}.html")
+    _clinks.append(f"<li><a href=\"{cs}.html\">{e(cn_)} County, {e(sname)}</a>: {len(rs)} projects, {fmt_mw(tot_)} MW</li>")
+page("Counties with the most planned US power capacity (EIA-860M)", "The 150 US counties with the most planned generator capacity, linked to project lists.",
+     f"<h1>Counties with the most planned power capacity</h1><ul>{''.join(_clinks)}</ul>",
+     {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Counties with the most planned power capacity"}, "county/index.html")
+urls.append("county/")
 
 # Query-shaped pages: delayed projects by state (latest EIA diff) and the EIA-860M status-code FAQ.
 if _idx:
