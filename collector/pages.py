@@ -447,6 +447,30 @@ if _idx:
     page("EIA-860M monthly change reports", "Monthly diffs of the US planned power-plant pipeline.",
          f"<h1>EIA-860M monthly change reports</h1><ul>{lis}</ul>", {"@context": "https://schema.org", "@type": "CollectionPage", "name": "EIA-860M monthly change reports"}, "changes/index.html")
 
+# G9: per-state RSS feeds of EIA-860M change events, linked from each state page.
+import datetime
+from xml.sax.saxutils import escape as _x
+for st_ in sorted(by_state):
+    evs = sorted(chg_state.get(st_, []), key=lambda c: c["date"], reverse=True)[:100]
+    sname = STATES.get(st_, st_)
+    def _d(c):
+        if c["event"] == "new": return "new project"
+        if c["event"] == "changed": return f"{c['field']}: {c['old']} to {c['new']}"
+        return "dropped from the report"
+    items = "".join(f"<item><title>{_x(sname)}: {_x(c['project_name'] or c['queue_id'])} ({_x(_d(c))})</title><link>{SITE}state/{st_}.html</link>"
+                    f"<guid isPermaLink=\"false\">{_x(c['date'] + '-' + c['queue_id'] + '-' + c['event'] + '-' + c['field'])}</guid>"
+                    f"<pubDate>{datetime.datetime.strptime(c['date'], '%Y-%m-%d').strftime('%a, %d %b %Y 14:00:00 +0000')}</pubDate>"
+                    f"<description>{_x(c['technology'])} {_x(c['mw'])} MW, {_x(c['county'])} County. {_x(_d(c))}.</description></item>" for c in evs)
+    with open(os.path.join(DOCS, "state", f"{st_}.xml"), "w") as f:
+        f.write(f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Planned power projects in {_x(sname)}: changes (EIA-860M)</title>'
+                f'<link>{SITE}state/{st_}.html</link><description>New, changed and dropped planned generators in {_x(sname)} from EIA-860M, archived by Queue Ledger.</description>{items}</channel></rss>')
+    hp = os.path.join(DOCS, "state", f"{st_}.html")
+    h = open(hp).read()
+    if "application/rss+xml" not in h:
+        h = h.replace("</head>", f'<link rel="alternate" type="application/rss+xml" title="{_x(sname)} changes" href="{SITE}state/{st_}.xml"></head>', 1)
+        h = h.replace("</h1>", f'</h1><p class=muted><a href="{SITE}state/{st_}.xml">RSS feed of changes in {_x(sname)}</a></p>', 1)
+        open(hp, "w").write(h)
+
 # County pages for the 150 counties with the most planned MW.
 _cty = defaultdict(list)
 for r in rows:
