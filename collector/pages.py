@@ -359,6 +359,7 @@ print("extra pages:", combo, "state-technology + largest + findings")
 import csv as _csv, glob as _glob
 os.makedirs(os.path.join(DOCS, "changes"), exist_ok=True)
 _idx = []
+_tl = []
 def _ym(d):
     return d[:7]
 for fp in sorted(_glob.glob(os.path.join(DATA, "changes", "20??-??-??.csv"))):
@@ -385,6 +386,7 @@ for fp in sorted(_glob.glob(os.path.join(DATA, "changes", "20??-??-??.csv"))):
     rtrs = "".join(f"<tr><td>{e(x['project_name'])}</td><td>{e(x['developer'])}</td><td>{e(x['technology'])}</td><td>{e(STATES.get(x['state'], x['state']))}</td><td class=n>{fmt_mw(fm(x))}</td></tr>"
                    for x in sorted(rem, key=fm, reverse=True)[:25])
     st = sd("status")
+    techlinks = ' · '.join(f'<a href="{day}-tech-{slug(t_)}.html">{e(t_)}</a>' for t_ in sorted({x['technology'] for x in new + rem + slip if x['technology']}) if len([y for y in new + rem + slip if y['technology'] == t_]) >= 3)
     title = f"New US power projects in the EIA-860M queue, {day}: {len(new)} added, {len(rem)} dropped"
     body = (f"<h1>What changed in the US power-plant pipeline, {e(day)}</h1>"
             f"<p class=sub>Diff of the two latest EIA Form EIA-860M files archived by Queue Ledger. "
@@ -394,7 +396,7 @@ for fp in sorted(_glob.glob(os.path.join(DATA, "changes", "20??-??-??.csv"))):
             f"<div class=tile><b>{len(slip)}</b>operating dates pushed later</div>"
             f"<div class=tile><b>{len(pull)}</b>operating dates pulled earlier</div>"
             f"<div class=tile><b>{len(st)}</b>status changes</div></div>"
-            f"<h2>New projects by state</h2><table class=sort><tr><th>State</th><th class=n>Projects</th><th class=n>MW</th></tr>{srows}</table>"
+            f"<h2>By technology</h2><p>{techlinks}</p><h2>New projects by state</h2><table class=sort><tr><th>State</th><th class=n>Projects</th><th class=n>MW</th></tr>{srows}</table>"
             f"<h2>Largest new projects</h2><table class=sort><tr><th>Project</th><th>Owner</th><th>Technology</th><th>State</th><th class=n>MW</th><th>Planned operation</th></tr>{trs}</table>"
             f"<h2>Dropped from the report</h2><p class=muted>Absent from the newer file: canceled, withdrawn, or moved to operating.</p>"
             f"<table class=sort><tr><th>Project</th><th>Owner</th><th>Technology</th><th>State</th><th class=n>MW</th></tr>{rtrs}</table>"
@@ -419,6 +421,26 @@ for fp in sorted(_glob.glob(os.path.join(DATA, "changes", "20??-??-??.csv"))):
              {"@context": "https://schema.org", "@type": "Article", "headline": t2, "author": {"@type": "Person", "name": "Frank Gilroy"}, "datePublished": day,
               "mainEntityOfPage": f"{SITE}changes/{day}-{st_}.html"}, f"changes/{day}-{st_}.html")
         urls.append(f"changes/{day}-{st_}.html")
+    for tn_ in sorted({x["technology"] for x in new + rem + slip if x["technology"]}):
+        tn_new = [x for x in new if x["technology"] == tn_]; tn_rem = [x for x in rem if x["technology"] == tn_]
+        tn_slip = [x for x in slip if x["technology"] == tn_]
+        if len(tn_new) + len(tn_rem) + len(tn_slip) < 3:
+            continue
+        tsl = slug(tn_)
+        def _r3(x): return f"<tr><td>{e(x['project_name'])}</td><td>{e(x['developer'])}</td><td>{e(STATES.get(x['state'], x['state']))}</td><td class=n data-v=\"{fm(x)}\">{fmt_mw(fm(x))}</td><td>{e(x['proposed_cod'])}</td></tr>"
+        h3 = "<tr><th>Project</th><th>Owner</th><th>State</th><th class=n>MW</th><th>Planned operation</th></tr>"
+        t3 = f"Planned {tn_} projects, EIA-860M {day}: {len(tn_new)} added, {len(tn_rem)} dropped, {len(tn_slip)} delayed"
+        sl3 = "".join(f"<tr><td>{e(x['project_name'])}</td><td>{e(STATES.get(x['state'], x['state']))}</td><td>{e(x['old'])}</td><td>{e(x['new'])}</td><td class=n>{fmt_mw(fm(x))}</td></tr>" for x in sorted(tn_slip, key=fm, reverse=True)[:40])
+        b3 = (f"<h1>Planned {e(tn_)} projects: what changed, {e(day)}</h1><p class=sub>{len(tn_new)} added ({fmt_mw(sum(fm(x) for x in tn_new))} MW), "
+              f"{len(tn_rem)} dropped, {len(tn_slip)} with a later planned operating month. <a href=\"{day}.html\">All technologies</a> · <a href=\"../technology/\">Planned {e(tn_)} by state</a></p>"
+              + (f"<h2>Added</h2><table class=sort>{h3}{''.join(_r3(x) for x in sorted(tn_new, key=fm, reverse=True))}</table>" if tn_new else "")
+              + (f"<h2>Dropped from the report</h2><table class=sort>{h3}{''.join(_r3(x) for x in sorted(tn_rem, key=fm, reverse=True))}</table>" if tn_rem else "")
+              + (f"<h2>Delayed (largest 40)</h2><table class=sort><tr><th>Project</th><th>State</th><th>Was</th><th>Now</th><th class=n>MW</th></tr>{sl3}</table>" if tn_slip else "")
+              + f"<p class=muted>Source: <a href=\"https://www.eia.gov/electricity/data/eia860m/\">EIA-860M</a>, public domain.</p>")
+        page(t3, f"{len(tn_new)} new, {len(tn_rem)} dropped and {len(tn_slip)} delayed planned {tn_} projects in the {day} EIA-860M update, by owner and state.", b3,
+             {"@context": "https://schema.org", "@type": "Article", "headline": t3, "author": {"@type": "Person", "name": "Frank Gilroy"}, "datePublished": day,
+              "mainEntityOfPage": f"{SITE}changes/{day}-tech-{tsl}.html"}, f"changes/{day}-tech-{tsl}.html")
+        _tl.append((tn_, f"{day}-tech-{tsl}.html"))
     _idx.append((day, len(new), len(rem), sum(fm(x) for x in new)))
 if _idx:
     lis = "".join(f"<li><a href=\"{d}.html\">{d}</a>: {n} new ({fmt_mw(m_)} MW), {r_} dropped</li>" for d, n, r_, m_ in reversed(_idx))
