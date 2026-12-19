@@ -345,7 +345,7 @@ fbody = (f"<h1>What is in the US power-plant pipeline: EIA-860M, {e(release)}</h
          f"<h2>By technology</h2><ul>{li_t}</ul><h2>Top states by planned MW</h2><ul>{li_s}</ul>"
          f"<h2>By planned operating year</h2><ul>{li_y}</ul>"
          f"<p>Details: <a href=\"technology/\">by technology</a>, <a href=\"state/\">by state</a>, "
-         f"<a href=\"largest.html\">the 100 largest</a>, <a href=\"changes/\">monthly change reports</a>. Queue Ledger keeps every monthly release, so the next report will show "
+         f"<a href=\"largest.html\">the 100 largest</a>, <a href=\"changes/\">monthly change reports</a>, <a href=\"delayed.html\">delayed projects</a>, <a href=\"eia-860m-status-codes.html\">status codes explained</a>. Queue Ledger keeps every monthly release, so the next report will show "
          f"what slipped, what was canceled and what is new.</p>")
 fld = {"@context": "https://schema.org", "@type": "Article", "headline": f"What is in the US power-plant pipeline: EIA-860M, {release}",
        "author": {"@type": "Person", "name": "Frank Gilroy"}, "datePublished": today, "mainEntityOfPage": f"{SITE}findings.html"}
@@ -446,6 +446,42 @@ if _idx:
     lis = "".join(f"<li><a href=\"{d}.html\">{d}</a>: {n} new ({fmt_mw(m_)} MW), {r_} dropped</li>" for d, n, r_, m_ in reversed(_idx))
     page("EIA-860M monthly change reports", "Monthly diffs of the US planned power-plant pipeline.",
          f"<h1>EIA-860M monthly change reports</h1><ul>{lis}</ul>", {"@context": "https://schema.org", "@type": "CollectionPage", "name": "EIA-860M monthly change reports"}, "changes/index.html")
+
+# Query-shaped pages: delayed projects by state (latest EIA diff) and the EIA-860M status-code FAQ.
+if _idx:
+    _day = _idx[-1][0]
+    _ev = [x for x in _csv.DictReader(open(os.path.join(DATA, "changes", f"{_day}.csv"))) if x["iso"] == "EIA-860M" and x["event"] == "changed" and x["field"] == "proposed_cod" and x["old"] and x["new"] and x["new"] > x["old"]]
+    def _mo(a, b):
+        try: return (int(b[:4]) - int(a[:4])) * 12 + int(b[5:7]) - int(a[5:7])
+        except ValueError: return 0
+    def _fm(x):
+        try: return float(x["mw"] or 0)
+        except ValueError: return 0.0
+    _bs = {}
+    for x in _ev:
+        b = _bs.setdefault(x["state"], [0, 0.0, 0]); b[0] += 1; b[1] += _fm(x); b[2] += _mo(x["old"], x["new"])
+    _rows = "".join(f"<tr><td><a href=\"changes/{_day}-{s_}.html\">{e(STATES.get(s_, s_))}</a></td><td class=n>{c}</td><td class=n data-v=\"{m_}\">{fmt_mw(m_)}</td><td class=n data-v=\"{mo/c:.2f}\">{mo/c:.1f}</td></tr>"
+                    for s_, (c, m_, mo) in sorted(_bs.items(), key=lambda kv: -kv[1][1]))
+    _top = "".join(f"<tr><td>{e(x['project_name'])}</td><td>{e(x['developer'])}</td><td>{e(x['technology'])}</td><td>{e(STATES.get(x['state'], x['state']))}</td><td class=n data-v=\"{_fm(x)}\">{fmt_mw(_fm(x))}</td><td>{e(x['old'])}</td><td>{e(x['new'])}</td></tr>"
+                   for x in sorted(_ev, key=_fm, reverse=True)[:50])
+    _t = f"Delayed US power projects by state: {len(_ev)} planned operating dates pushed later (EIA-860M, {_day})"
+    _b = (f"<h1>Which planned US power projects were delayed?</h1><p class=sub>{len(_ev)} generators had their planned operating month moved later in the {e(_day)} EIA-860M update, "
+          f"{fmt_mw(sum(_fm(x) for x in _ev))} MW in total. Diff of the two latest files. <a href=\"changes/{_day}.html\">Full change report</a></p>"
+          f"<h2>By state</h2><table class=sort><tr><th>State</th><th class=n>Delayed projects</th><th class=n>MW</th><th class=n>Avg months later</th></tr>{_rows}</table>"
+          f"<h2>Largest delayed projects</h2><table class=sort><tr><th>Project</th><th>Owner</th><th>Technology</th><th>State</th><th class=n>MW</th><th>Was</th><th>Now</th></tr>{_top}</table>")
+    page(_t, f"{len(_ev)} planned US power projects slipped in the latest EIA-860M update. Delays by state, with the largest projects, owner and old and new operating month.", _b,
+         {"@context": "https://schema.org", "@type": "Article", "headline": _t, "author": {"@type": "Person", "name": "Frank Gilroy"}, "datePublished": _day, "mainEntityOfPage": f"{SITE}delayed.html"}, "delayed.html")
+    urls.append("delayed.html")
+_cnt = Counter(code(r) for r in rows)
+_faq = [(c, STATUS_LABEL.get(c, c), _cnt.get(c, 0)) for c in STATUS_LABEL]
+_fl = "".join(f"<h2>({e(c)}) {e(l)}</h2><p>{n:,} planned generators currently carry this status code in the latest EIA-860M file.</p>" for c, l, n in _faq)
+_ft = "EIA-860M status codes explained: what P, L, T, U, V and TS mean"
+page(_ft, "What each EIA-860M planned-generator status code means, with the current count of US generators in each.",
+     f"<h1>{e(_ft)}</h1><p class=sub>Form EIA-860M lists planned generators with a two-letter status. Counts are from the {e(release)} file. "
+     f"See <a href=\"findings.html\">the pipeline overview</a> and <a href=\"delayed.html\">delayed projects</a>.</p>{_fl}",
+     {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": f"What does EIA-860M status {c} mean?", "acceptedAnswer": {"@type": "Answer", "text": f"{l}. {n} planned generators currently have this code."}} for c, l, n in _faq]},
+     "eia-860m-status-codes.html")
+urls.append("eia-860m-status-codes.html")
 
 # Sitemap: index, state pages, and any monthly change pages already built.
 for fn in sorted(os.listdir(os.path.join(DOCS, "changes"))) if os.path.isdir(os.path.join(DOCS, "changes")) else []:
