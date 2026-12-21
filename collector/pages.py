@@ -39,7 +39,7 @@ STATES = {
 }
 STATUS_LABEL = {"P": "Planned, approvals not started", "L": "Approvals pending", "T": "Approvals received",
                 "U": "Under construction (50% or less)", "V": "Under construction (over 50%)",
-                "TS": "Construction complete, not yet operating"}
+                "TS": "Construction complete, not yet operating", "OT": "Other"}
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from person import looks_like_person  # noqa: E402
@@ -82,6 +82,7 @@ by_state = defaultdict(list)
 for r in rows:
     if r["state"] in STATES:
         by_state[r["state"]].append(r)
+_last_chg = max((c["date"] for c in changes), default=today)
 chg_state = defaultdict(list)
 for c in changes:
     chg_state[c["state"]].append(c)
@@ -158,8 +159,8 @@ for st in sorted(by_state):
             f"{e('new project' if c['event'] == 'new' else c['field'] + ': ' + c['old'] + ' to ' + c['new'] if c['event'] == 'changed' else 'dropped from the report')}"
             f"</td></tr>" for c in sc[:200]) + "</table>")
     else:
-        chg = ("<h2>Changes since the previous release</h2><p class=muted>None recorded yet. Queue Ledger started "
-               "capturing EIA-860M in November 2026; changes appear after the next monthly release.</p>")
+        chg = (f"<h2>Changes since the previous release</h2><p class=muted>No changes in the {_last_chg} release. "
+               "Queue Ledger started capturing EIA-860M in November 2026.</p>")
     body = (f"<h1>Planned power plants in {e(name)}</h1>"
             f"<p class=sub>{len(rs):,} planned projects, {fmt_mw(total)} MW, from the EIA-860M {e(release)} release. "
             f"<a href=\"{st}.csv\">Download CSV</a> · <a href=\"./\">All states</a></p>"
@@ -549,7 +550,7 @@ if _idx:
     _bs = {}
     for x in _ev:
         b = _bs.setdefault(x["state"], [0, 0.0, 0]); b[0] += 1; b[1] += _fm(x); b[2] += _mo(x["old"], x["new"])
-    _rows = "".join(f"<tr><td><a href=\"changes/{_day}-{s_}.html\">{e(STATES.get(s_, s_))}</a></td><td class=n>{c}</td><td class=n data-v=\"{m_}\">{fmt_mw(m_)}</td><td class=n data-v=\"{mo/c:.2f}\">{mo/c:.1f}</td></tr>"
+    _rows = "".join(f"<tr><td>{(f'<a href=\"changes/{_day}-{s_}.html\">' + e(STATES.get(s_, s_)) + '</a>') if os.path.exists(os.path.join(DOCS, 'changes', f'{_day}-{s_}.html')) else e(STATES.get(s_, s_))}</td><td class=n>{c}</td><td class=n data-v=\"{m_}\">{fmt_mw(m_)}</td><td class=n data-v=\"{mo/c:.2f}\">{mo/c:.1f}</td></tr>"
                     for s_, (c, m_, mo) in sorted(_bs.items(), key=lambda kv: -kv[1][1]))
     _top = "".join(f"<tr><td>{e(x['project_name'])}</td><td>{e(x['developer'])}</td><td>{e(x['technology'])}</td><td>{e(STATES.get(x['state'], x['state']))}</td><td class=n data-v=\"{_fm(x)}\">{fmt_mw(_fm(x))}</td><td>{e(x['old'])}</td><td>{e(x['new'])}</td></tr>"
                    for x in sorted(_ev, key=_fm, reverse=True)[:50])
@@ -564,7 +565,7 @@ if _idx:
 _cnt = Counter(code(r) for r in rows)
 _faq = [(c, STATUS_LABEL.get(c, c), _cnt.get(c, 0)) for c in STATUS_LABEL]
 _fl = "".join(f"<h2>({e(c)}) {e(l)}</h2><p>{n:,} planned generators currently carry this status code in the latest EIA-860M file.</p>" for c, l, n in _faq)
-_ft = "EIA-860M status codes explained: what P, L, T, U, V and TS mean"
+_ft = "EIA-860M status codes explained: what P, L, T, U, V, TS and OT mean"
 page(_ft, "What each EIA-860M planned-generator status code means, with the current count of US generators in each.",
      f"<h1>{e(_ft)}</h1><p class=sub>Form EIA-860M lists planned generators with a two-letter status. Counts are from the {e(release)} file. "
      f"See <a href=\"findings.html\">the pipeline overview</a> and <a href=\"delayed.html\">delayed projects</a>.</p>{_fl}",
