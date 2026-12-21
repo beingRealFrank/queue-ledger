@@ -345,7 +345,7 @@ fbody = (f"<h1>What is in the US power-plant pipeline: EIA-860M, {e(release)}</h
          f"<h2>By technology</h2><ul>{li_t}</ul><h2>Top states by planned MW</h2><ul>{li_s}</ul>"
          f"<h2>By planned operating year</h2><ul>{li_y}</ul>"
          f"<p>Details: <a href=\"technology/\">by technology</a>, <a href=\"state/\">by state</a>, "
-         f"<a href=\"largest.html\">the 100 largest</a>, <a href=\"changes/\">monthly change reports</a>, <a href=\"delayed.html\">delayed projects</a>, <a href=\"county/\">top counties</a>, <a href=\"eia-860m-status-codes.html\">status codes explained</a>. Queue Ledger keeps every monthly release, so the next report will show "
+         f"<a href=\"largest.html\">the 100 largest</a>, <a href=\"changes/\">monthly change reports</a>, <a href=\"delayed.html\">delayed projects</a>, <a href=\"county/\">top counties</a>, <a href=\"online/\">expected online by month</a>, <a href=\"eia-860m-status-codes.html\">status codes explained</a>. Queue Ledger keeps every monthly release, so the next report will show "
          f"what slipped, what was canceled and what is new.</p>")
 fld = {"@context": "https://schema.org", "@type": "Article", "headline": f"What is in the US power-plant pipeline: EIA-860M, {release}",
        "author": {"@type": "Person", "name": "Frank Gilroy"}, "datePublished": today, "mainEntityOfPage": f"{SITE}findings.html"}
@@ -497,6 +497,44 @@ page("Counties with the most planned US power capacity (EIA-860M)", "The 150 US 
      f"<h1>Counties with the most planned power capacity</h1><ul>{''.join(_clinks)}</ul>",
      {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Counties with the most planned power capacity"}, "county/index.html")
 urls.append("county/")
+
+# B2: "Expected online in <Month YYYY>" pages for the next 12 months of planned operating dates.
+_mon = ["January","February","March","April","May","June","July","August","September","October","November","December"]
+_on = defaultdict(list)
+for r in rows:
+    m_ = re.match(r"(20\d\d)-(\d\d)", r.get("proposed_cod", "") or "")
+    if m_ and r["state"] in STATES:
+        _on[m_.group(0)].append(r)
+_cur = dt.date.today().replace(day=1)
+_olinks = []
+for _i in range(12):
+    _y, _m0 = divmod(_cur.month - 1 + _i, 12)
+    ym = f"{_cur.year + _y}-{_m0 + 1:02d}"; mname = f"{_mon[_m0]} {_cur.year + _y}"
+    rs = sorted(_on.get(ym, []), key=mw, reverse=True)
+    if not rs:
+        continue
+    tot_ = sum(mw(r) for r in rs)
+    _bt = defaultdict(float)
+    for r in rs: _bt[r["technology"] or "Other"] += mw(r)
+    tli = "".join(f"<li>{e(t_)}: {fmt_mw(v_)} MW</li>" for t_, v_ in sorted(_bt.items(), key=lambda kv: -kv[1]))
+    ttl = f"US power plants planned to come online in {mname}: {len(rs)} projects, {fmt_mw(tot_)} MW (EIA-860M)"
+    trs_ = "".join(f"<tr><td>{e(r['project_name'])}</td><td>{e(r['developer'])}</td><td>{e(r['technology'])}</td><td>{e(STATES.get(r['state'], r['state']))}</td>"
+                   f"<td class=n data-v=\"{mw(r)}\">{fmt_mw(mw(r))}</td><td>{e(STATUS_LABEL.get(code(r), r['status']))}</td></tr>" for r in rs[:300])
+    more = f"<p class=muted>Largest 300 of {len(rs)} shown. Full data in the CSV downloads.</p>" if len(rs) > 300 else ""
+    page(ttl, f"{len(rs)} US generators with a planned operating month of {mname}, {fmt_mw(tot_)} MW, by owner, technology and state.",
+         f"<h1>Power plants expected online in {e(mname)}</h1><p class=sub>{len(rs)} projects, {fmt_mw(tot_)} MW with a planned operating month of {e(mname)} in the EIA-860M {e(release)} release. "
+         f"Planned dates often slip: see <a href=\"../delayed.html\">delayed projects</a>. <a href=\"index.html\">Next 12 months</a></p>"
+         f"<h2>By technology</h2><ul>{tli}</ul><table class=sort><tr><th>Project</th><th>Owner</th><th>Technology</th><th>State</th><th class=n>MW</th><th>Status</th></tr>{trs_}</table>{more}",
+         {"@context": "https://schema.org", "@type": "Dataset", "name": ttl, "description": f"US generators planned to begin operating in {mname}, from EIA Form EIA-860M.",
+          "url": f"{SITE}online/{ym}.html", "license": "https://creativecommons.org/publicdomain/zero/1.0/", "creator": {"@type": "Person", "name": "Frank Gilroy"},
+          "isBasedOn": "https://www.eia.gov/electricity/data/eia860m/"}, f"online/{ym}.html")
+    urls.append(f"online/{ym}.html")
+    _olinks.append(f"<li><a href=\"{ym}.html\">{e(mname)}</a>: {len(rs)} projects, {fmt_mw(tot_)} MW</li>")
+if _olinks:
+    page("US power plants expected online in the next 12 months (EIA-860M)", "Planned US generator operating dates by month for the next 12 months, with MW totals.",
+         f"<h1>Power plants expected online, next 12 months</h1><ul>{''.join(_olinks)}</ul>",
+         {"@context": "https://schema.org", "@type": "CollectionPage", "name": "US power plants expected online by month"}, "online/index.html")
+    urls.append("online/")
 
 # Query-shaped pages: delayed projects by state (latest EIA diff) and the EIA-860M status-code FAQ.
 if _idx:
