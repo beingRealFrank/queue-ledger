@@ -8,19 +8,21 @@ queue_id,project_name,developer,technology,fuel,mw,state,county,status,proposed_
 68982-SGG01,Singing Grass Wind,Public Service Co of Colorado,Onshore Wind Turbine,WND,603,CO,Kit Carson,"(U) Under construction, less than or equal to 50 percent complete",2027-09,39.201143,-102.8576
 58987-II-B,Chokecherry and Sierra Madre Wind,Power Company of Wyoming LLC,Onshore Wind Turbine,WND,553.5,WY,Carbon,"(U) Under construction, less than or equal to 50 percent complete",2033-12,41.683056,-107.2
 64847-CRTW1,Rail Tie Wind,Repsol Renewables NA,Onshore Wind Turbine,WND,504,WY,Albany,(L) Regulatory approvals pending. Not under construction,2029-06,41.055833,-105.4942
+70954-TWE,Towner Wind,Public Service Co of Colorado,Onshore Wind Turbine,WND,500,CO,Kiowa,(T) Regulatory approvals received. Not under construction,2027-09,38.399731,-102.0861
 68204-MEITW,IP Meitner Wind,"Intersect USA, LLC",Onshore Wind Turbine,WND,500,TX,Roberts,(L) Regulatory approvals pending. Not under construction,2028-02,35.696972,-100.8213
 69690-PG2,Panther Grove 2,Panther Grove 2 LLC,Onshore Wind Turbine,WND,472.5,IL,Livingston,"(U) Under construction, less than or equal to 50 percent complete",2027-12,40.815283,-88.86191
 69873-CRW02,Cheyenne Ridge II,Public Service Co of Colorado,Onshore Wind Turbine,WND,438,CO,Cheyenne,"(U) Under construction, less than or equal to 50 percent complete",2027-07,38.997719,-102.3593
 63818-78787,"Panther Grove Wind, LLC","Panther Grove Wind, LLC",Onshore Wind Turbine,WND,423,IL,Woodford,"(TS) Construction complete, but not yet in commercial operation",2026-12,40.7129,-89.1706
 62954-GEN1,Alle-Catt Wind Energy LLC,Invenergy Services LLC,Onshore Wind Turbine,WND,340,NY,Allegany,"(V) Under construction, more than 50 percent complete",2026-12,42.262038,-78.20154
+71011-LEC,Laurel Energy Center,"Laurel Energy Center, LLC",Onshore Wind Turbine,WND,312,TX,Pecos,"(U) Under construction, less than or equal to 50 percent complete",2027-08,31.014271,-102.7867
 68184-COLES,Coles Wind,"Coles Wind, LLC",Onshore Wind Turbine,WND,300,IL,Coles,"(U) Under construction, less than or equal to 50 percent complete",2027-05,39.605953,-88.18026
 60070-GEN,Nolin Hills,"Nolin Hills Wind, LLC",Onshore Wind Turbine,WND,300,OR,Umatilla,"(P) Planned for installation, but regulatory approvals not initiated",2027-12,45.55455,-119.1143
 68186-FIRE,Firelands Wind,"Firelands Wind, LLC",Onshore Wind Turbine,WND,297,OH,Huron,"(U) Under construction, less than or equal to 50 percent complete",2027-05,41.210325,-82.77908
 59243-CHAN1,Changing Winds,Invenergy Services LLC,Onshore Wind Turbine,WND,288,TX,Castro,(L) Regulatory approvals pending. Not under construction,2028-03,34.511944,-102.0519
 69606-7496,"Monarch Creek Wind, LLC","Monarch Creek Wind, LLC",Onshore Wind Turbine,WND,287.6,TX,Throckmorton,"(V) Under construction, more than 50 percent complete",2027-02,33.183899,-99.42239
 67542-BHWP,Blue Hills Wind Project,"Greenalia Wind Power Blue Hills, LLC",Onshore Wind Turbine,WND,276,TX,Val Verde,(L) Regulatory approvals pending. Not under construction,2029-12,30.233597,-101.3636
-69588-YCWT,"Yellow Cat Wind, LLC","RWE Americas, LLC",Onshore Wind Turbine,WND,270,TX,Navarro,"(V) Under construction, more than 50 percent complete",2026-12,32.07,-96.83
-69403-GOOD2,Goodnight Wind II,"FGE Goodnight II, LLC",Onshore Wind Turbine,WND,265.5,TX,Armstrong,"(U) Under construction, less than or equal to 50 percent complete",2027-05,34.937162,-101.4339
+69588-YCWT,"Yellow Cat Wind, LLC","RWE Americas, LLC",Onshore Wind Turbine,WND,270,TX,Navarro,"(TS) Construction complete, but not yet in commercial operation",2026-12,32.07,-96.83
+69403-GOOD2,Goodnight Wind II,"FGE Goodnight II, LLC",Onshore Wind Turbine,WND,265.5,TX,Armstrong,"(V) Under construction, more than 50 percent complete",2027-05,34.937162,-101.4339
 68873-BIGS,Big Sampson Wind,"Big Sampson Wind Project, LLC",Onshore Wind Turbine,WND,265,TX,Crockett,"(TS) Construction complete, but not yet in commercial operation",2026-12,30.981883,-101.8505
 70299-814,"Pioneer Creek Wind, LLC","NextEra Energy Resources, LLC",Onshore Wind Turbine,WND,252,KS,Ford,"(V) Under construction, more than 50 percent complete",2027-03,37.735053,-99.80556
 64835-,Silver Queen Wind Farm,"Silver Queen Wind Farm, LLC",Onshore Wind Turbine,WND,252,IA,Crawford,(L) Regulatory approvals pending. Not under construction,2028-10,42.002397,-95.1316
@@ -34,6 +36,8 @@ queue_id,project_name,developer,technology,fuel,mw,state,county,status,proposed_
 65948-PNW01,Plum Nellie Wind Farm LLC,Plum Nellie Wind Farm LLC,Onshore Wind Turbine,WND,201.6,KS,Cloud,"(P) Planned for installation, but regulatory approvals not initiated",2027-10,39.376786,-97.55649
 68179-TEMPW,Templeton Wind,"Templeton Wind Energy Center, LLC",Onshore Wind Turbine,WND,200.2,IN,Benton,(T) Regulatory approvals received. Not under construction,2027-06,40.519676,-87.15039
 66968-BFW00,Blackford Wind,"Leeward Asset Management, LLC",Onshore Wind Turbine,WND,200,IN,Blackford,"(V) Under construction, more than 50 percent complete",2026-12,40.402078,-85.30058
+71037-CCWT,"Camp Creek Wind, LLC","RWE Americas, LLC",Onshore Wind Turbine,WND,200,IL,McDonough,"(V) Under construction, more than 50 percent complete",2026-12,40.383017,-90.56452
+71043-PCWT,"Prairie Creek Wind, LLC","RWE Americas, LLC",Onshore Wind Turbine,WND,200,IN,Blackford,"(V) Under construction, more than 50 percent complete",2027-12,40.507053,-85.30586
 61687-PLMCK,Plum Creek,Geronimo Power,Onshore Wind Turbine,WND,200,MN,Cottonwood,(L) Regulatory approvals pending. Not under construction,2028-12,44.14504,-95.38272
 69657-NS1,New Salem Wind I,New Salem Wind I,Onshore Wind Turbine,WND,200,ND,Morton,"(P) Planned for installation, but regulatory approvals not initiated",2028-12,46.730181,-101.3054
 68090-WILLO,Willow Beach Wind,AES Clean Energy,Onshore Wind Turbine,WND,200,TX,Brazoria,(L) Regulatory approvals pending. Not under construction,2029-02,29.249522,-95.13416
@@ -47,17 +51,18 @@ queue_id,project_name,developer,technology,fuel,mw,state,county,status,proposed_
 66976-WAPPA,"Carol Wind, LLC","Carol Wind, LLC",Onshore Wind Turbine,WND,167.8,TX,Potter,(T) Regulatory approvals received. Not under construction,2027-12,35.259819,-102.0643
 63342-BKII,McCrae Wind Energy II,"McCrae Wind Energy II, LLC",Onshore Wind Turbine,WND,162.1,TX,Glasscock,"(TS) Construction complete, but not yet in commercial operation",2026-12,31.754037,-101.6752
 66651-37565,Arco Wind and Solar Project,PacifiCorp,Onshore Wind Turbine,WND,153,ID,Bonneville,(T) Regulatory approvals received. Not under construction,2027-12,43.557,-112.4415
-59971-ESTR1,Easter,"Enbridge Wind (Easter), LLC",Onshore Wind Turbine,WND,152,TX,Castro,"(V) Under construction, more than 50 percent complete",2027-03,34.668882,-102.3517
-67347-OF1,Osagrove Flats Wind,Avangrid Power LLC,Onshore Wind Turbine,WND,150,IL,LaSalle,"(TS) Construction complete, but not yet in commercial operation",2026-11,40.941383,-88.97152
-60272-WT1,"Cone Renewable Energy Project, LLC","Cone Renewable Energy Project, LLC",Onshore Wind Turbine,WND,150,TX,Crosby,(L) Regulatory approvals pending. Not under construction,2027-11,33.8093,-101.3424
+59971-ESTR1,Easter,"Enbridge Wind (Easter), LLC",Onshore Wind Turbine,WND,152,TX,Castro,"(TS) Construction complete, but not yet in commercial operation",2027-03,34.668882,-102.3517
+60272-WT1,"Cone Renewable Energy Project, LLC","Cone Renewable Energy Project, LLC",Onshore Wind Turbine,WND,150,TX,Crosby,"(U) Under construction, less than or equal to 50 percent complete",2027-11,33.8093,-101.3424
 68766-PFGWP,Pioneer Field Wind Power,"Greenalia Wind Power Pioneer Field, LLC",Onshore Wind Turbine,WND,136.2,TX,Tom Green,"(P) Planned for installation, but regulatory approvals not initiated",2030-11,31.19494,-100.2118
 68191-HRTG,Heritage Wind,"Heritage Wind, LLC",Onshore Wind Turbine,WND,126,NY,Orleans,"(P) Planned for installation, but regulatory approvals not initiated",2028-06,43.170976,-78.17454
 62263-GEN1,Saddle Mountain East Wind Farm,EDP Renewables North America LLC,Onshore Wind Turbine,WND,126,WA,Adams,"(P) Planned for installation, but regulatory approvals not initiated",2029-10,46.789,-119.346
+70980-G6316,Greeley Wind,Greeley Wind Nebraska,Onshore Wind Turbine,WND,115,NE,Greeley,"(U) Under construction, less than or equal to 50 percent complete",2027-12,41.502658,-98.61697
 68768-BRGWP,Blackwelder Ranch Wind,"Greenalia Wind Power Blackwelder Ranch, LLC",Onshore Wind Turbine,WND,110.4,TX,Pecos,"(P) Planned for installation, but regulatory approvals not initiated",2030-06,30.81256,-102.1865
 67346-Q1335,Hoffman Falls Wind 2,Liberty Renewables Incorporated,Onshore Wind Turbine,WND,103.5,NY,Madison,"(P) Planned for installation, but regulatory approvals not initiated",2029-03,42.964628,-75.75371
 62894-WT,High Bridge Wind Project,"High Bridge Wind, LLC",Onshore Wind Turbine,WND,103.2,NY,Chenango,"(P) Planned for installation, but regulatory approvals not initiated",2027-12,42.437923,-75.48056
+71044-PC2WT,"Prairie Creek Wind Farm II, LLC","RWE Americas, LLC",Onshore Wind Turbine,WND,100,IN,Blackford,"(V) Under construction, more than 50 percent complete",2027-12,40.46313,-85.4
 68228-Q1448,Agricola Wind,Liberty Renewables Incorporated,Onshore Wind Turbine,WND,99,NY,Cayuga,"(P) Planned for installation, but regulatory approvals not initiated",2029-04,42.755287,-76.53902
-70235-68372,Mulqueeney Wind Energy,Mulqueeney Wind Energy LLC,Onshore Wind Turbine,WND,80,CA,Alameda,"(V) Under construction, more than 50 percent complete",2026-11,37.69742,-121.5891
+70235-68372,Mulqueeney Wind Energy,Mulqueeney Wind Energy LLC,Onshore Wind Turbine,WND,80,CA,Alameda,"(V) Under construction, more than 50 percent complete",2026-12,37.69742,-121.5891
 63653-SNDHC,Sand Hill C,Viracocha Wind LLC,Onshore Wind Turbine,WND,80,CA,Alameda,(L) Regulatory approvals pending. Not under construction,2027-12,37.769695,-121.5961
 58175-JWPI,Jawbone Wind Project,Triple Oak Power LLC,Onshore Wind Turbine,WND,80,MT,Wheatland,"(U) Under construction, less than or equal to 50 percent complete",2029-12,46.508056,-109.7278
 61511-BCNE,Burt County Wind,"RWE Americas, LLC",Onshore Wind Turbine,WND,75,NE,Burt,(L) Regulatory approvals pending. Not under construction,2029-09,41.886,-96.345

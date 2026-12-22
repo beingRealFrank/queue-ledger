@@ -1,5 +1,5 @@
 queue_id,project_name,developer,technology,fuel,mw,state,county,status,proposed_cod,latitude,longitude
-68294-VIO1,Viola Generating Station,"Evergy Kansas Central, Inc",Natural Gas Fired Combined Cycle,NG,765,KS,Sumner,(T) Regulatory approvals received. Not under construction,2029-01,37.331481,-97.67
+68294-VIO1,Chisholm Trail Generating Station,"Evergy Kansas Central, Inc",Natural Gas Fired Combined Cycle,NG,765,KS,Sumner,(T) Regulatory approvals received. Not under construction,2029-01,37.331481,-97.67
 68295-MCN1,McNew Generating Station,"Evergy Kansas Central, Inc",Natural Gas Fired Combined Cycle,NG,765,KS,Reno,(T) Regulatory approvals received. Not under construction,2030-01,38.00595,-97.92166
 68053-LEG,Legend Power Station,Entergy Texas Inc.,Natural Gas Fired Combined Cycle,NG,754,TX,Jefferson,(L) Regulatory approvals pending. Not under construction,2028-07,29.880219,-93.99573
 1364-5,Mill Creek (KY),Louisville Gas & Electric Co,Natural Gas Fired Combined Cycle,NG,740,KY,Jefferson,"(V) Under construction, more than 50 percent complete",2027-06,38.0525,-85.9103
@@ -10,7 +10,7 @@ queue_id,project_name,developer,technology,fuel,mw,state,county,status,proposed_
 68504-SLES2,Sandow Lakes Energy Station,"SL Energy Power Plant I, LLC",Natural Gas Fired Combined Cycle,NG,645,TX,Lee,"(P) Planned for installation, but regulatory approvals not initiated",2028-12,30.419441,-97.19124
 62022-GEN1,Lincoln Land Energy Center,Lincoln Land Energy Center LLC,Natural Gas Fired Combined Cycle,NG,638.4,IL,Sangamon,"(P) Planned for installation, but regulatory approvals not initiated",2030-06,39.5788,-89.57984
 62022-GEN2,Lincoln Land Energy Center,Lincoln Land Energy Center LLC,Natural Gas Fired Combined Cycle,NG,638.4,IL,Sangamon,"(P) Planned for installation, but regulatory approvals not initiated",2030-06,39.5788,-89.57984
-63802-G001,Shady Hills Combined Cycle Facility,"Shady Hills Energy Center, LLC",Natural Gas Fired Combined Cycle,NG,612,FL,Pasco,"(TS) Construction complete, but not yet in commercial operation",2026-12,28.366667,-82.55833
+63802-G001,Shady Hills Combined Cycle Facility,"Shady Hills Energy Center, LLC",Natural Gas Fired Combined Cycle,NG,612,FL,Pasco,"(TS) Construction complete, but not yet in commercial operation",2027-01,28.366667,-82.55833
 63911-MECN,MEC North,MEC North,Natural Gas Fired Combined Cycle,NG,500,MI,Calhoun,(T) Regulatory approvals received. Not under construction,2034-06,42.233559,-84.96234
 63912-MECS,MEC South,MEC South,Natural Gas Fired Combined Cycle,NG,500,MI,Calhoun,(L) Regulatory approvals pending. Not under construction,2034-06,42.237103,-84.95915
 69071-CT1,Bison Generation Station,Basin Electric Power Coop,Natural Gas Fired Combined Cycle,NG,496,ND,Williams,(L) Regulatory approvals pending. Not under construction,2029-02,48.327932,-103.3127
@@ -58,6 +58,7 @@ queue_id,project_name,developer,technology,fuel,mw,state,county,status,proposed_
 3407-STG1,Kingston,Tennessee Valley Authority,Natural Gas Fired Combined Cycle,NG,323,TN,Roane,"(P) Planned for installation, but regulatory approvals not initiated",2027-12,35.8992,-84.5194
 3399-STG2,Cumberland (TN),Tennessee Valley Authority,Natural Gas Fired Combined Cycle,NG,323,TN,Stewart,"(P) Planned for installation, but regulatory approvals not initiated",2029-01,36.3903,-87.6539
 3399-STG1,Cumberland (TN),Tennessee Valley Authority,Natural Gas Fired Combined Cycle,NG,323,TN,Stewart,"(U) Under construction, less than or equal to 50 percent complete",2034-12,36.3903,-87.6539
+1353-BSU3S,Big Sandy,Kentucky Power Co,Natural Gas Fired Combined Cycle,NG,314,KY,Lawrence,"(P) Planned for installation, but regulatory approvals not initiated",2031-03,38.1707,-82.6176
 68214-1B,Franklin Farms 1&2,Entergy Louisiana LLC,Natural Gas Fired Combined Cycle,NG,311,LA,Richland,(L) Regulatory approvals pending. Not under construction,2028-12,32.53246,-91.62767
 68214-2B,Franklin Farms 1&2,Entergy Louisiana LLC,Natural Gas Fired Combined Cycle,NG,311,LA,Richland,(L) Regulatory approvals pending. Not under construction,2028-12,32.53246,-91.62767
 69449-1B,Richland Parish Power Station 1&2,Entergy Louisiana LLC,Natural Gas Fired Combined Cycle,NG,311,LA,Richland,"(P) Planned for installation, but regulatory approvals not initiated",2030-03,32.468339,-91.68038
@@ -86,6 +87,8 @@ queue_id,project_name,developer,technology,fuel,mw,state,county,status,proposed_
 69799-F2G03,Project Matador Gas Plant (PMG),Fermi America,Natural Gas Fired Combined Cycle,NG,260,TX,Carson,"(P) Planned for installation, but regulatory approvals not initiated",2028-09,35.283762,-101.569
 69595-STGEN,Saddleback Generation Station,Copia Power,Natural Gas Fired Combined Cycle,NG,250,AZ,Maricopa,"(P) Planned for installation, but regulatory approvals not initiated",2030-12,33.410034,-113.1694
 69595-STGN2,Saddleback Generation Station,Copia Power,Natural Gas Fired Combined Cycle,NG,250,AZ,Maricopa,"(P) Planned for installation, but regulatory approvals not initiated",2030-12,33.410034,-113.1694
+1353-BSU3A,Big Sandy,Kentucky Power Co,Natural Gas Fired Combined Cycle,NG,239,KY,Lawrence,"(P) Planned for installation, but regulatory approvals not initiated",2031-03,38.1707,-82.6176
+1353-BSU3B,Big Sandy,Kentucky Power Co,Natural Gas Fired Combined Cycle,NG,239,KY,Lawrence,"(P) Planned for installation, but regulatory approvals not initiated",2031-03,38.1707,-82.6176
 60206-HCCA1,Wolf Summit Energy,Wolf Summit Energy LLC,Natural Gas Fired Combined Cycle,NG,207.4,WV,Harrison,(L) Regulatory approvals pending. Not under construction,2028-12,39.287039,-80.32287
 69799-F1S01,Project Matador Gas Plant (PMG),Fermi America,Natural Gas Fired Combined Cycle,NG,105,TX,Carson,"(P) Planned for installation, but regulatory approvals not initiated",2027-12,35.283762,-101.569
 69799-F1S02,Project Matador Gas Plant (PMG),Fermi America,Natural Gas Fired Combined Cycle,NG,105,TX,Carson,"(P) Planned for installation, but regulatory approvals not initiated",2027-12,35.283762,-101.569

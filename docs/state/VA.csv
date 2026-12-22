@@ -1,6 +1,7 @@
 queue_id,project_name,developer,technology,fuel,mw,state,county,status,proposed_cod,latitude,longitude
 64550-CVOWC,Coastal Virginia Offshore Wind (CVOW) Commercial Project,Dominion Energy Inc.,Offshore Wind Turbine,WND,2640,VA,,"(U) Under construction, less than or equal to 50 percent complete",2027-01,36.907956,-75.34907
 68071-BELLF,Bellflower Solar (VA),Dominion Renewable Energy,Solar Photovoltaic,SUN,600,VA,Brunswick,"(P) Planned for installation, but regulatory approvals not initiated",2030-01,37,-78
+71039-CBPV,"Cassius Blue Solar, LLC","RWE Americas, LLC",Solar Photovoltaic,SUN,370,VA,Sussex,"(V) Under construction, more than 50 percent complete",2029-06,36.882554,-77.55213
 68076-ROCKY,Rocky Run Solar,Dominion Renewable Energy,Solar Photovoltaic,SUN,300,VA,Brunswick,"(P) Planned for installation, but regulatory approvals not initiated",2028-01,37,-78
 3797-CERC1,Chesterfield,Virginia Electric & Power Co,Natural Gas Fired Combustion Turbine,NG,250,VA,Chesterfield,(L) Regulatory approvals pending. Not under construction,2029-06,37.3822,-77.3833
 3797-CERC2,Chesterfield,Virginia Electric & Power Co,Natural Gas Fired Combustion Turbine,NG,250,VA,Chesterfield,(L) Regulatory approvals pending. Not under construction,2029-06,37.3822,-77.3833
@@ -12,9 +13,10 @@ queue_id,project_name,developer,technology,fuel,mw,state,county,status,proposed_
 69582-CSTP,"Chester Solar Technology Park, LLC","Chester Solar Technology Park, LLC",Solar Photovoltaic,SUN,160,VA,Chesterfield,"(V) Under construction, more than 50 percent complete",2027-12,37.317,-77.466
 65665-HEPU1,Hecate Energy Pulaski 1,AES Clean Energy,Solar Photovoltaic,SUN,150,VA,Pulaski,(L) Regulatory approvals pending. Not under construction,2028-04,37.139595,-80.68741
 67352-CPVCL,"CPV County Line Solar, LLC","CPV County Line Solar, LLC",Solar Photovoltaic,SUN,150,VA,Charlotte,"(P) Planned for installation, but regulatory approvals not initiated",2030-12,37.190161,-78.68228
-68194-RIVER,Riverstone Solar,"Riverstone Solar, LLC",Solar Photovoltaic,SUN,149.5,VA,Buckingham,(T) Regulatory approvals received. Not under construction,2027-10,37.72839,-78.45188
+68194-RIVER,Riverstone Solar,"Riverstone Solar, LLC",Solar Photovoltaic,SUN,149.5,VA,Buckingham,(T) Regulatory approvals received. Not under construction,2029-05,37.72839,-78.45188
 67884-ENX27,Two Oaks Solar and Storage LLC,Two Oaks Solar and Storage,Solar Photovoltaic,SUN,118,VA,Louisa,"(P) Planned for installation, but regulatory approvals not initiated",2029-11,38.013053,-77.93117
 65043-DUSO,Dulles Solar and Storage,Dominion Energy Inc.,Solar Photovoltaic,SUN,100,VA,Loudoun,"(V) Under construction, more than 50 percent complete",2026-12,38.95,-77.5
+71036-BRPV,"Blue Rock Solar, LLC","RWE Americas, LLC",Solar Photovoltaic,SUN,100,VA,Buckingham,"(V) Under construction, more than 50 percent complete",2027-12,37.372319,-78.45275
 68205-GRNWD,Greenwood Solar I,"Greenwood Solar I, LLC",Solar Photovoltaic,SUN,100,VA,Culpeper,(T) Regulatory approvals received. Not under construction,2028-06,38.427261,-77.90787
 68073-BLUER,Blue Ridge Solar,Dominion Renewable Energy,Solar Photovoltaic,SUN,95,VA,Pittsylvania,"(U) Under construction, less than or equal to 50 percent complete",2027-07,36.790101,-79.42875
 66315-CCSO,Clover Creek Solar,Dominion Energy Inc.,Solar Photovoltaic,SUN,77.2,VA,Halifax,"(U) Under construction, less than or equal to 50 percent complete",2027-06,36.816641,-78.69262
@@ -26,15 +28,14 @@ queue_id,project_name,developer,technology,fuel,mw,state,county,status,proposed_
 66313-MOCO,Moon Corner Solar,Dominion Energy Inc.,Solar Photovoltaic,SUN,60,VA,Richmond,"(U) Under construction, less than or equal to 50 percent complete",2026-12,37.89,-76.54
 64767-TC001,Pigeon Run Solar Project,"Pigeon Run Solar, LLC",Solar Photovoltaic,SUN,60,VA,Campbell,"(P) Planned for installation, but regulatory approvals not initiated",2029-07,37.158473,-79.05564
 64768-TC001,Zenith Solar,"Zenith Solar, LLC",Solar Photovoltaic,SUN,60,VA,Pittsylvania,"(P) Planned for installation, but regulatory approvals not initiated",2030-07,36.817763,-79.23328
-68970-HOFEL,Ho-Fel Solar,Ho-Fel Solar LLC,Solar Photovoltaic,SUN,50.2,VA,Isle of Wight,"(TS) Construction complete, but not yet in commercial operation",2026-11,36.673032,-76.88201
+71048-WYBA,"Wythe BESS, LLC","RWE Americas, LLC",Batteries,MWH,52,VA,Wythe,"(V) Under construction, more than 50 percent complete",2027-06,36.874298,-80.82316
+68970-HOFEL,Ho-Fel Solar,Ho-Fel Solar LLC,Solar Photovoltaic,SUN,50.2,VA,Isle of Wight,"(U) Under construction, less than or equal to 50 percent complete",2027-11,36.673032,-76.88201
 65043-DUST,Dulles Solar and Storage,Dominion Energy Inc.,Batteries,MWH,50,VA,Loudoun,"(V) Under construction, more than 50 percent complete",2026-12,38.95,-77.5
 67215-ENX25,Sun Ridge Solar,"Sun Ridge Solar, LLC",Solar Photovoltaic,SUN,50,VA,Rockingham,"(V) Under construction, more than 50 percent complete",2026-12,38.314898,-78.74463
-67884-ENX28,Two Oaks Solar and Storage LLC,Two Oaks Solar and Storage,Batteries,MWH,50,VA,Louisa,"(P) Planned for installation, but regulatory approvals not initiated",2027-11,38.013053,-77.93117
 65286-ENX18,Caden Energix Piney River LLC,Caden Energix Piney River LLC,Solar Photovoltaic,SUN,50,VA,Amherst,(L) Regulatory approvals pending. Not under construction,2028-12,37.696818,-79.02306
 65930-10,Redbud Run Solar,Dominion Renewable Energy,Solar Photovoltaic,SUN,30,VA,Frederick,"(P) Planned for installation, but regulatory approvals not initiated",2028-10,39.21157,-78.08417
 66695-HRSPN,Horsepen Branch Solar,Horsepen Branch Solar,Solar Photovoltaic,SUN,25,VA,Louisa,"(P) Planned for installation, but regulatory approvals not initiated",2028-12,37.961,-77.792
 70546-JAR-3,Jarratt Energy Facility,"Torch Operating Company, LLC",Solar Photovoltaic,SUN,22.4,VA,Greensville,(T) Regulatory approvals received. Not under construction,2027-11,36.822306,-77.51345
-70232-EVERG,"Evergreen Energy Center, LLC","East Point Energy, LLC",Batteries,MWH,20,VA,Loudoun,"(V) Under construction, more than 50 percent complete",2026-11,39.044885,-77.58191
 70231-BETHL,"Bethlehem Energy Center, LLC - (VA)","East Point Energy, LLC",Batteries,MWH,20,VA,Prince William,"(U) Under construction, less than or equal to 50 percent complete",2026-12,38.781889,-77.5426
 70233-RAILR,"Railroad Energy Center, LLC","East Point Energy, LLC",Batteries,MWH,20,VA,Prince William,"(U) Under construction, less than or equal to 50 percent complete",2026-12,38.781689,-77.54202
 70234-REID,"Reid Energy Center, LLC","East Point Energy, LLC",Batteries,MWH,20,VA,Prince William,"(U) Under construction, less than or equal to 50 percent complete",2026-12,38.729874,-77.59242
@@ -52,10 +53,6 @@ queue_id,project_name,developer,technology,fuel,mw,state,county,status,proposed_
 70130-141,Suffolk - VA 0141 (Johnson South),CVE US VA Suffolk 141 LLC,Solar Photovoltaic,SUN,5,VA,Suffolk City,"(U) Under construction, less than or equal to 50 percent complete",2027-11,36.70257,-76.79211
 70132-426,Waynesboro - VA 0426 (Patterson B),CVE US VA Patterson 426 LLC,Solar Photovoltaic,SUN,5,VA,Augusta,"(U) Under construction, less than or equal to 50 percent complete",2027-11,38.14701,-78.87457
 67647-KINGL,Kinglet,Cypress Creek Renewables,Solar Photovoltaic,SUN,5,VA,Stafford,(L) Regulatory approvals pending. Not under construction,2027-12,38.350511,-77.47619
-70550-9014,Meadow Creek VA BESS 1,Meadow Creek VA BESS 1 LLC,Batteries,MWH,4,VA,Craig,"(V) Under construction, more than 50 percent complete",2026-11,37.4897,-80.1189
-70551-90915,Piney River VA BESS 1,Piney River VA BESS 1 LLC,Batteries,MWH,4,VA,Nelson,"(V) Under construction, more than 50 percent complete",2026-11,37.7187,-79.0054
-70552-90913,Colleen VA BESS 1,Colleen VA BESS 1 LLC,Batteries,MWH,4,VA,Nelson,"(V) Under construction, more than 50 percent complete",2026-11,37.7103,-78.9463
-70553-90912,Salem VA BESS 1,Salem VA BESS 1 LLC,Batteries,MWH,4,VA,Salem City,"(V) Under construction, more than 50 percent complete",2026-11,37.2892,-80.03
 68070-ALBER,Alberta Solar,Dominion Renewable Energy,Solar Photovoltaic,SUN,3,VA,Brunswick,"(U) Under construction, less than or equal to 50 percent complete",2026-12,36.841728,-77.91051
 65313-ES,Elm Spring Solar 1,Antares Group Inc,Solar Photovoltaic,SUN,3,VA,Augusta,"(P) Planned for installation, but regulatory approvals not initiated",2028-12,38.0945,-78.9595
 65312-SV,Shenvalee Solar,Antares Group Inc,Solar Photovoltaic,SUN,3,VA,Augusta,"(P) Planned for installation, but regulatory approvals not initiated",2029-12,38.0249,-79.0335

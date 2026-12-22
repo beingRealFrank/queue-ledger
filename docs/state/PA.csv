@@ -17,7 +17,7 @@ queue_id,project_name,developer,technology,fuel,mw,state,county,status,proposed_
 3122-CA1,Homer City Generating Station,"Homer City Generation, L.P.",Natural Gas Fired Combined Cycle,NG,268,PA,Indiana,"(P) Planned for installation, but regulatory approvals not initiated",2029-11,40.512825,-79.19611
 67950-MFS1,Moonlight Flats Solar Power 1,"Moonlight Flats Solar Power, LLC",Solar Photovoltaic,SUN,250,PA,Clearfield,"(P) Planned for installation, but regulatory approvals not initiated",2030-12,41.092288,-78.17989
 68993-ENX40,MPG Solar,"MPG Solar, LLC",Solar Photovoltaic,SUN,162,PA,Centre,(T) Regulatory approvals received. Not under construction,2028-07,41.060649,-78.04193
-67870-ENX34,Clermont Solar,"Clermont Solar, LLC",Solar Photovoltaic,SUN,120,PA,McKean,"(U) Under construction, less than or equal to 50 percent complete",2026-12,41.656025,-78.56731
+67870-ENX34,Clermont Solar,"Clermont Solar, LLC",Solar Photovoltaic,SUN,120,PA,McKean,"(V) Under construction, more than 50 percent complete",2026-12,41.656025,-78.56731
 70908-HBUG1,Hoodlebug Solar,Hoodlebug Solar Energy LLC,Solar Photovoltaic,SUN,110,PA,Indiana,"(P) Planned for installation, but regulatory approvals not initiated",2028-06,40.5438,-79.1005
 68014-BRDFS,Bradford Solar PA,Vesper Energy Development LLC,Solar Photovoltaic,SUN,100.5,PA,Bradford,(L) Regulatory approvals pending. Not under construction,2027-12,41.721657,-76.53663
 70364-GEN1,Walker Solar,MN8 Energy LLC,Solar Photovoltaic,SUN,80,PA,Juniata,"(U) Under construction, less than or equal to 50 percent complete",2027-03,40.585531,-77.34537
@@ -25,8 +25,9 @@ queue_id,project_name,developer,technology,fuel,mw,state,county,status,proposed_
 68995-ENX38,Dover Solar (PA),"Dover Solar, LLC (PA)",Solar Photovoltaic,SUN,75,PA,York,(T) Regulatory approvals received. Not under construction,2027-11,40.01169,-76.8234
 68810-MORA,Mora Solar,Cypress Creek Renewables,Solar Photovoltaic,SUN,60,PA,Carbon,"(P) Planned for installation, but regulatory approvals not initiated",2027-12,41.062982,-75.63435
 68930-ENX36,MC Solar,"MC Solar, LLC",Solar Photovoltaic,SUN,50,PA,Mercer,"(U) Under construction, less than or equal to 50 percent complete",2027-01,41.412805,-80.43245
-66850-BEAC1,Beaver Creek Solar,Urban Grid Solar,Solar Photovoltaic,SUN,34.2,PA,Franklin,(L) Regulatory approvals pending. Not under construction,2027-06,40.086625,-77.66283
-70495-WEL02,Welcome Solar II,Welcome Solar II LLC,Solar Photovoltaic,SUN,21,PA,Crawford,"(TS) Construction complete, but not yet in commercial operation",2026-11,41.527468,-80.40419
+66850-BEAC1,Beaver Creek Solar,"Panthera Grid Partners, LLC",Solar Photovoltaic,SUN,34.2,PA,Franklin,(L) Regulatory approvals pending. Not under construction,2027-06,40.086625,-77.66283
+70495-WEL02,Welcome Solar II,Welcome Solar II LLC,Solar Photovoltaic,SUN,21,PA,Crawford,"(TS) Construction complete, but not yet in commercial operation",2026-12,41.527468,-80.40419
+70940-WEL01,"Welcome Solar I, LLC",Welcome Solar LLC,Solar Photovoltaic,SUN,21,PA,Mercer,"(TS) Construction complete, but not yet in commercial operation",2027-01,41.3825,-80.4283
 70240-PFNON,PF Onsite BESS,PF Onsite Generation LLC,Batteries,MWH,21,PA,Luzerne,(L) Regulatory approvals pending. Not under construction,2027-06,40.918616,-76.07934
 70597-ABESR,Abes Run Solar,Oriden LLC,Solar Photovoltaic,SUN,20,PA,Clearfield,"(TS) Construction complete, but not yet in commercial operation",2026-12,41.646,-71.086
 67954-BRPV1,BAI-Boyles Run-Phase I,"Boyles Run Solar I, LLC",Solar Photovoltaic,SUN,15.9,PA,Northumberland,"(P) Planned for installation, but regulatory approvals not initiated",2028-09,40.771847,-76.78119
@@ -52,15 +53,14 @@ queue_id,project_name,developer,technology,fuel,mw,state,county,status,proposed_
 62401-NA1,Allegheny L&D2 Hydroelectric Project,Rye Development,Conventional Hydroelectric,WAT,4.5,PA,Allegheny,"(P) Planned for installation, but regulatory approvals not initiated",2030-11,40.89444,-79.91361
 62401-NA2,Allegheny L&D2 Hydroelectric Project,Rye Development,Conventional Hydroelectric,WAT,4.5,PA,Allegheny,"(P) Planned for installation, but regulatory approvals not initiated",2030-12,40.89444,-79.91361
 69996-HEMLK,Penn Hemlock Solar LLC,Dimension Energy LLC,Solar Photovoltaic,SUN,3,PA,Snyder,"(U) Under construction, less than or equal to 50 percent complete",2026-12,40.693001,-77.10099
-70004-MONRO,Monroe Route 35 Solar LLC,Dimension Energy LLC,Solar Photovoltaic,SUN,3,PA,Juniata,"(U) Under construction, less than or equal to 50 percent complete",2026-12,40.685584,-77.13704
-70006-PERRR,Perry Route 104 Solar LLC,Dimension Energy LLC,Solar Photovoltaic,SUN,3,PA,Snyder,"(U) Under construction, less than or equal to 50 percent complete",2026-12,40.740172,-77.01011
 70008-WPERR,West Perry Planing Mill Road Solar LLC,Dimension Energy LLC,Solar Photovoltaic,SUN,3,PA,Snyder,"(U) Under construction, less than or equal to 50 percent complete",2027-02,40.689203,-77.14223
 69998-WHTCH,Franklin White Church Road Solar LLC,Dimension Energy LLC,Solar Photovoltaic,SUN,3,PA,Snyder,"(U) Under construction, less than or equal to 50 percent complete",2027-03,40.780457,-77.08402
 69999-GREEB,Greenwood Bottom Road Solar LLC,Dimension Energy LLC,Solar Photovoltaic,SUN,3,PA,Columbia,"(U) Under construction, less than or equal to 50 percent complete",2027-03,41.117527,-76.48308
 70000-GREER,Greenwood Route 254 Solar LLC,Dimension Energy LLC,Solar Photovoltaic,SUN,3,PA,Columbia,"(U) Under construction, less than or equal to 50 percent complete",2027-03,41.130477,-76.51152
 70003-TAYLR,Madison Taylor Road Solar LLC,Dimension Energy LLC,Solar Photovoltaic,SUN,3,PA,Columbia,"(U) Under construction, less than or equal to 50 percent complete",2027-03,41.112516,-76.538
 70564-SALER,Salem Route 11 Solar LLC,Dimension Energy LLC,Solar Photovoltaic,SUN,3,PA,Luzerne,"(U) Under construction, less than or equal to 50 percent complete",2027-03,41.072294,-76.2001
-70005-SHOOF,Penn Shoofly Solar LLC,Dimension Energy LLC,Solar Photovoltaic,SUN,3,PA,Columbia,(T) Regulatory approvals received. Not under construction,2027-05,41.115059,-76.4738
+70004-MONRO,Monroe Route 35 Solar LLC,Dimension Energy LLC,Solar Photovoltaic,SUN,3,PA,Juniata,"(U) Under construction, less than or equal to 50 percent complete",2027-05,40.685584,-77.13704
+70005-SHOOF,Penn Shoofly Solar LLC,Dimension Energy LLC,Solar Photovoltaic,SUN,3,PA,Columbia,"(U) Under construction, less than or equal to 50 percent complete",2027-05,41.115059,-76.4738
 69994-MONTR,Montour Tower Drive Solar LLC,Dimension Energy LLC,Solar Photovoltaic,SUN,3,PA,Columbia,(T) Regulatory approvals received. Not under construction,2027-09,40.981975,-76.52315
 69995-MUNCL,Muncy Creek Lime Bluff Road Solar,Dimension Energy LLC,Solar Photovoltaic,SUN,3,PA,Lycoming,(T) Regulatory approvals received. Not under construction,2027-11,41.22184,-76.75467
 70075-409,Bigler - PA 0409 (Flango 1),CVE US PA Bigler 409 LLC,Solar Photovoltaic,SUN,3,PA,Clearfield,"(U) Under construction, less than or equal to 50 percent complete",2027-11,40.803436,-78.42275
@@ -74,6 +74,8 @@ queue_id,project_name,developer,technology,fuel,mw,state,county,status,proposed_
 70077-437,Bigler - PA 0437 (Flango 3),CVE US PA Bigler 437 LLC,Solar Photovoltaic,SUN,3,PA,Clearfield,"(U) Under construction, less than or equal to 50 percent complete",2027-12,40.80344,-78.42275
 70120-185,New Alexandria - PA 0185 (Weimer),CVE US PA New Alexandria 185 LLC,Solar Photovoltaic,SUN,3,PA,Westmoreland,"(U) Under construction, less than or equal to 50 percent complete",2027-12,40.40255,-79.42805
 70169-486,Monroe - PA 0486 (Acey),CVE US PA Monroe 486 LLC,Solar Photovoltaic,SUN,3,PA,Clarion,"(U) Under construction, less than or equal to 50 percent complete",2027-12,41.13178,-79.4476
+71016-MTMRS,Matamoral Solar,Engie Distributed Renewables Development LLC,Solar Photovoltaic,SUN,3,PA,Dauphin,"(U) Under construction, less than or equal to 50 percent complete",2027-12,40.437,-76.922
+71017-VINCE,Vincent Solar,Engie Distributed Renewables Development LLC,Solar Photovoltaic,SUN,3,PA,Northumberland,"(U) Under construction, less than or equal to 50 percent complete",2027-12,41.097558,-76.82297
 70076-436,Bigler - PA 0436 (Flango 2),CVE US PA Bigler 436 LLC,Solar Photovoltaic,SUN,3,PA,Clearfield,"(U) Under construction, less than or equal to 50 percent complete",2028-02,40.80344,-78.42252
 70024-BEAVE,Beaver Gross Road Solar LLC,Dimension Energy LLC,Solar Photovoltaic,SUN,3,PA,Snyder,(T) Regulatory approvals received. Not under construction,2028-03,40.747397,-77.18922
 70028-CONRR,Delaware Conrath Road Solar LLC,Dimension Energy LLC,Solar Photovoltaic,SUN,3,PA,Northumberland,(T) Regulatory approvals received. Not under construction,2028-03,41.113012,-76.85038
@@ -99,6 +101,7 @@ queue_id,project_name,developer,technology,fuel,mw,state,county,status,proposed_
 69697-CW-5,CW Bill Young Hydropower Project,"C.W. Bill Young Hydropower Group, Inc",Conventional Hydroelectric,WAT,1.2,PA,Allegheny,(L) Regulatory approvals pending. Not under construction,2031-10,40.54028,-79.81556
 69697-CW-6,CW Bill Young Hydropower Project,"C.W. Bill Young Hydropower Group, Inc",Conventional Hydroelectric,WAT,1.2,PA,Allegheny,(L) Regulatory approvals pending. Not under construction,2031-10,40.54028,-79.81556
 69697-CW-7,CW Bill Young Hydropower Project,"C.W. Bill Young Hydropower Group, Inc",Conventional Hydroelectric,WAT,1.2,PA,Allegheny,(L) Regulatory approvals pending. Not under construction,2031-10,40.54028,-79.81556
+70995-PALQT,PA - LOWES - Quakertown,"EDPRNA DG Energy Development, LLC",Solar Photovoltaic,SUN,1.1,PA,Bucks,"(TS) Construction complete, but not yet in commercial operation",2026-12,40.420084,-75.34289
 70128-479,Roulette - PA 0479,CVE US PA Roulette 479 LLC,Solar Photovoltaic,SUN,1.1,PA,Potter,"(U) Under construction, less than or equal to 50 percent complete",2027-12,41.777,-78.1995
 69698-DAS-1,Dashields Hydroelectric Project,Dashields Hydropower Corporations,Conventional Hydroelectric,WAT,1.1,PA,Allegheny,(L) Regulatory approvals pending. Not under construction,2030-08,40.549546,-80.20544
 69698-DAS-2,Dashields Hydroelectric Project,Dashields Hydropower Corporations,Conventional Hydroelectric,WAT,1.1,PA,Allegheny,(L) Regulatory approvals pending. Not under construction,2030-08,40.549546,-80.20544

@@ -19,8 +19,9 @@ queue_id,project_name,developer,technology,fuel,mw,state,county,status,proposed_
 68284-PE-8,Puuloa Energy,Puuloa Energy LLC,Other Waste Biomass,OBL,9.4,HI,Honolulu,"(P) Planned for installation, but regulatory approvals not initiated",2029-04,21.347833,-157.9506
 68284-PE-9,Puuloa Energy,Puuloa Energy LLC,Other Waste Biomass,OBL,9.4,HI,Honolulu,"(P) Planned for installation, but regulatory approvals not initiated",2029-04,21.347833,-157.9506
 55369-BESS1,Hamakua Energy Plant,Hamakua Energy LP,Batteries,MWH,7.5,HI,Hawaii,"(P) Planned for installation, but regulatory approvals not initiated",2030-11,20.0939,-155.4711
-66002-MVSBA,AES Mountain View Solar,AES Distributed Energy,Batteries,MWH,7,HI,Honolulu,"(V) Under construction, more than 50 percent complete",2026-11,21.45799,-158.1767
-66002-MVSPV,AES Mountain View Solar,AES Distributed Energy,Solar Photovoltaic,SUN,7,HI,Honolulu,"(V) Under construction, more than 50 percent complete",2026-11,21.45799,-158.1767
+66002-MVSBA,AES Mountain View Solar,AES Distributed Energy,Batteries,MWH,7,HI,Honolulu,"(V) Under construction, more than 50 percent complete",2026-12,21.45799,-158.1767
+66002-MVSPV,AES Mountain View Solar,AES Distributed Energy,Solar Photovoltaic,SUN,7,HI,Honolulu,"(V) Under construction, more than 50 percent complete",2026-12,21.45799,-158.1767
 68285-PS-1,Puuloa Solar,Puuloa Solar LLC,Solar Photovoltaic,SUN,6.4,HI,Honolulu,"(P) Planned for installation, but regulatory approvals not initiated",2027-11,21.351522,-157.9269
 68285-PS-2,Puuloa Solar,Puuloa Solar LLC,Batteries,MWH,6,HI,Honolulu,"(P) Planned for installation, but regulatory approvals not initiated",2027-11,21.351522,-157.9269
-69766-KHLS,Kalaeloa Home Lands Solar,Pivot Energy,Solar Photovoltaic,SUN,1.7,HI,Honolulu,"(V) Under construction, more than 50 percent complete",2027-01,21.310594,-158.0863
+70506-61980,"VS GP HI Solar I, LLC",Valta Energy,Solar Photovoltaic,SUN,2,HI,,"(V) Under construction, more than 50 percent complete",2026-12,21.295639,-157.8176
+69766-KHLS,Kalaeloa Home Lands Solar,Pivot Energy,Solar Photovoltaic,SUN,1.7,HI,Honolulu,"(V) Under construction, more than 50 percent complete",2027-03,21.310594,-158.0863

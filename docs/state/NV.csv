@@ -23,7 +23,8 @@ queue_id,project_name,developer,technology,fuel,mw,state,county,status,proposed_
 65977-BF1PV,Boulder Flats Solar,"Boulder Flats Solar, LLC",Solar Photovoltaic,SUN,113,NV,Clark,"(V) Under construction, more than 50 percent complete",2028-12,35.878865,-114.9833
 69762-425LM,Southern Bighorn Solar 2,425LM 8ME LLC,Solar Photovoltaic,SUN,100,NV,Clark,(L) Regulatory approvals pending. Not under construction,2028-07,36.56117,-114.7413
 69762-BESS2,Southern Bighorn Solar 2,425LM 8ME LLC,Batteries,MWH,100,NV,Clark,(L) Regulatory approvals pending. Not under construction,2028-07,36.56117,-114.7413
-61912-MHSOL,McGinness Hills 3,Ormat Nevada Inc,Solar Photovoltaic,SUN,14,NV,Lander,"(U) Under construction, less than or equal to 50 percent complete",2027-05,39.5963,-116.8942
+70938-NVAPR,NV - Apple - Reno,"EDPRNA DG NV APL Reno, LLC",Solar Photovoltaic,SUN,20,NV,Washoe,"(TS) Construction complete, but not yet in commercial operation",2026-12,39.5629,-119.5507
+61912-MHSOL,McGinness Hills 3,Ormat Nevada Inc,Solar Photovoltaic,SUN,14,NV,Lander,"(V) Under construction, more than 50 percent complete",2027-05,39.5963,-116.8942
 66618-FL5,Fish Lake Geothermal,Fish Lake Geothermal LLC,Geothermal,GEO,9,NV,Esmeralda,"(P) Planned for installation, but regulatory approvals not initiated",2027-12,37.860925,-118.0341
 66618-FL4,Fish Lake Geothermal,Fish Lake Geothermal LLC,Geothermal,GEO,6.2,NV,Esmeralda,"(P) Planned for installation, but regulatory approvals not initiated",2027-12,37.860925,-118.0341
 66618-FL3,Fish Lake Geothermal,Fish Lake Geothermal LLC,Geothermal,GEO,4.7,NV,Esmeralda,"(P) Planned for installation, but regulatory approvals not initiated",2027-12,37.860925,-118.0341

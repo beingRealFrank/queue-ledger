@@ -16,12 +16,11 @@ queue_id,project_name,developer,technology,fuel,mw,state,county,status,proposed_
 70022-DCYSO,Decoy Solar Energy LLC,Invenergy Services LLC,Solar Photovoltaic,SUN,155,AR,Arkansas,"(U) Under construction, less than or equal to 50 percent complete",2027-12,34.463496,-91.52053
 70906-GRNL1,Greenlee Solar,"Greenlee Solar, LLC",Solar Photovoltaic,SUN,135,AR,Lee,"(U) Under construction, less than or equal to 50 percent complete",2027-12,34.904651,-91.08503
 69642-96513,Arkana Solar,Arkana Solar LLC,Solar Photovoltaic,SUN,100,AR,Columbia,"(P) Planned for installation, but regulatory approvals not initiated",2029-12,33.04521,-93.44841
-66851-FAIR1,Fairview Solar (AR),Urban Grid Solar,Solar Photovoltaic,SUN,75,AR,Ashley,(L) Regulatory approvals pending. Not under construction,2027-12,33.342883,-91.89495
-201-4,Thomas Fitzhugh,Arkansas Electric Coop Corp,Natural Gas Fired Combustion Turbine,NG,69.3,AR,Franklin,"(TS) Construction complete, but not yet in commercial operation",2026-12,35.462382,-93.80493
+66851-FAIR1,Fairview Solar (AR),"Panthera Grid Partners, LLC",Solar Photovoltaic,SUN,75,AR,Ashley,(L) Regulatory approvals pending. Not under construction,2027-12,33.342883,-91.89495
+201-4,Thomas Fitzhugh,Arkansas Electric Coop Corp,Natural Gas Fired Combustion Turbine,NG,69.3,AR,Franklin,"(TS) Construction complete, but not yet in commercial operation",2027-01,35.462382,-93.80493
 69695-CCM-1,Colonel Charles D. Maynard Project,Maynard Hydroelectric LLC,Conventional Hydroelectric,WAT,8.6,AR,Jefferson,(L) Regulatory approvals pending. Not under construction,2031-11,34.411873,-92.10319
 69695-CCM-2,Colonel Charles D. Maynard Project,Maynard Hydroelectric LLC,Conventional Hydroelectric,WAT,8.6,AR,Jefferson,(L) Regulatory approvals pending. Not under construction,2031-11,34.411873,-92.10319
 69695-CCM-3,Colonel Charles D. Maynard Project,Maynard Hydroelectric LLC,Conventional Hydroelectric,WAT,8.6,AR,Jefferson,(L) Regulatory approvals pending. Not under construction,2031-11,34.411873,-92.10319
-68208-LRZBR,City of Little Rock Solar Array,City of Little Rock - (AR),Solar Photovoltaic,SUN,4.9,AR,Pulaski,"(U) Under construction, less than or equal to 50 percent complete",2026-11,34.69761,-92.21437
 68557-FORRC,SR Forrest City,"SR Forrest City, LLC",Solar Photovoltaic,SUN,4.8,AR,St Francis,(T) Regulatory approvals received. Not under construction,2027-12,34.984256,-90.78602
 68569-ULM,SR Ulm,"SR Ulm, LLC",Solar Photovoltaic,SUN,4.8,AR,Prairie,(T) Regulatory approvals received. Not under construction,2027-12,34.577902,-91.45184
 68570-WHELN,SR West Helena,"SR West Helena, LLC",Solar Photovoltaic,SUN,4.8,AR,Phillips,(T) Regulatory approvals received. Not under construction,2027-12,34.552639,-90.68421

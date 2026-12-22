@@ -6,7 +6,10 @@ queue_id,project_name,developer,technology,fuel,mw,state,county,status,proposed_
 55972-CT-4,Cass County,Omaha Public Power District,Natural Gas Fired Combustion Turbine,NG,264,NE,Cass,(T) Regulatory approvals received. Not under construction,2029-02,40.947913,-95.96403
 55972-CT-5,Cass County,Omaha Public Power District,Natural Gas Fired Combustion Turbine,NG,264,NE,Cass,(T) Regulatory approvals received. Not under construction,2029-02,40.947913,-95.96403
 70515-PV1,Burt County Solar (Sandhills Energy),"Burt County Solar, LLC",Solar Photovoltaic,SUN,250,NE,Burt,"(U) Under construction, less than or equal to 50 percent complete",2028-10,41.712811,-96.15962
+70967-SOL1,Panama Energy Center,"Panama Energy Center, LLC",Solar Photovoltaic,SUN,202,NE,Lancaster,"(V) Under construction, more than 50 percent complete",2026-12,40.551918,-96.74858
+70980-G6316,Greeley Wind,Greeley Wind Nebraska,Onshore Wind Turbine,WND,115,NE,Greeley,"(U) Under construction, less than or equal to 50 percent complete",2027-12,41.502658,-98.61697
 66113-NEBE1,Big Elk Solar,"Lightsource Renewable Energy Asset Management, LLC",Solar Photovoltaic,SUN,100,NE,Washington,(L) Regulatory approvals pending. Not under construction,2027-12,41.475678,-96.29309
+70967-BESS1,Panama Energy Center,"Panama Energy Center, LLC",Batteries,MWH,80,NE,Lancaster,"(V) Under construction, more than 50 percent complete",2026-12,40.551918,-96.74858
 61511-BCNE,Burt County Wind,"RWE Americas, LLC",Onshore Wind Turbine,WND,75,NE,Burt,(L) Regulatory approvals pending. Not under construction,2029-09,41.886,-96.345
 7887-5,Terry Bundy Generating Station,Lincoln Electric System,Natural Gas Fired Combustion Turbine,NG,52,NE,Lancaster,(L) Regulatory approvals pending. Not under construction,2029-06,40.909653,-96.61309
 7887-6,Terry Bundy Generating Station,Lincoln Electric System,Natural Gas Fired Combustion Turbine,NG,52,NE,Lancaster,(L) Regulatory approvals pending. Not under construction,2029-06,40.909653,-96.61309

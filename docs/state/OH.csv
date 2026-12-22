@@ -11,10 +11,12 @@ queue_id,project_name,developer,technology,fuel,mw,state,county,status,proposed_
 65425-KWOOD,Kingwood Solar,Vesper Energy Development LLC,Solar Photovoltaic,SUN,175,OH,Greene,"(P) Planned for installation, but regulatory approvals not initiated",2027-12,39.782,-83.83
 65900-SPRIN,"Springwater Solar, LLC","Springwater Solar, LLC",Solar Photovoltaic,SUN,155,OH,Madison,"(U) Under construction, less than or equal to 50 percent complete",2027-04,39.82972,-83.2498
 66672-AG239,"Stark Solar, LLC","Samsung C&T Renewables, LLC",Solar Photovoltaic,SUN,150,OH,Stark,"(P) Planned for installation, but regulatory approvals not initiated",2027-08,40.852661,-81.15701
-68968-ENX37,Border Basin Solar,"Border Basin, LLC",Solar Photovoltaic,SUN,120,OH,Hancock,"(V) Under construction, more than 50 percent complete",2026-10,41.107431,-83.5722
+68968-ENX37,Border Basin Solar,"Border Basin, LLC",Solar Photovoltaic,SUN,120,OH,Hancock,"(V) Under construction, more than 50 percent complete",2026-12,41.107431,-83.5722
 68086-SBS,South Branch Solar,"Leeward Asset Management, LLC",Solar Photovoltaic,SUN,115,OH,Hancock,(L) Regulatory approvals pending. Not under construction,2027-06,41.128477,-83.51517
+71046-SRPV,"Scioto Ridge Solar, LLC","RWE Americas, LLC",Solar Photovoltaic,SUN,110,OH,Hardin,"(TS) Construction complete, but not yet in commercial operation",2026-12,40.584462,-83.72821
 66658-NOTT,Nottingham Solar,Nottingham Solar LLC,Solar Photovoltaic,SUN,100,OH,Harrison,"(U) Under construction, less than or equal to 50 percent complete",2027-03,40.189455,-81.04111
-68938-OHJE1,"Juliet Energy Project, LLC","Lightsource Renewable Energy Asset Management, LLC",Solar Photovoltaic,SUN,50,OH,Wood,"(TS) Construction complete, but not yet in commercial operation",2026-11,41.343803,-83.81598
+70965-FC001,"AEP - Hilliard, OH",Bloom Energy,Other Natural Gas,NG,79.2,OH,Franklin,"(V) Under construction, more than 50 percent complete",2027-02,40.01424,-83.123
+68938-OHJE1,"Juliet Energy Project, LLC","Lightsource Renewable Energy Asset Management, LLC",Solar Photovoltaic,SUN,50,OH,Wood,"(TS) Construction complete, but not yet in commercial operation",2027-01,41.343803,-83.81598
 68019-RICBA,Richwood Solar and Storage,"Samsung C&T Renewables, LLC",Batteries,MWH,50,OH,Union,"(P) Planned for installation, but regulatory approvals not initiated",2028-12,40.353175,-83.33117
 64073-GBS,"Great Bear Solar, LLC",Avangrid Power LLC,Solar Photovoltaic,SUN,46,OH,Van Wert,"(P) Planned for installation, but regulatory approvals not initiated",2027-12,40.9397,-84.5828
 66657-STEUB,Steubenville Solar,BQ Energy Development,Solar Photovoltaic,SUN,43,OH,Jefferson,"(P) Planned for installation, but regulatory approvals not initiated",2028-06,40.351722,-80.67036
@@ -22,3 +24,7 @@ queue_id,project_name,developer,technology,fuel,mw,state,county,status,proposed_
 69702-PI-1,Pike Island Hydroelectric Project,Pike Island Hydropower Corporation,Conventional Hydroelectric,WAT,10,OH,Jefferson,(L) Regulatory approvals pending. Not under construction,2029-01,40.151,-80.70569
 69702-PI-2,Pike Island Hydroelectric Project,Pike Island Hydropower Corporation,Conventional Hydroelectric,WAT,10,OH,Jefferson,(L) Regulatory approvals pending. Not under construction,2029-01,40.151,-80.70569
 69819-TRNTN,Trenton Solar - (OH),ENGIE Distributed Renewables Development LLC,Solar Photovoltaic,SUN,9.5,OH,Butler,"(U) Under construction, less than or equal to 50 percent complete",2027-05,39.455321,-84.46788
+70941-OHMLB,OH - Marcy - Lincoln Bucyrus 1,"CF OH Solar Lincoln Hwy Bucyrus1, LLC",Solar Photovoltaic,SUN,5,OH,Crawford,"(TS) Construction complete, but not yet in commercial operation",2026-12,40.812574,-82.92445
+70991-OHEUS,OH - Eaton (Ulrich) DG Solar 1,"EDPRNA DG Eaton Solar, LLC",Solar Photovoltaic,SUN,5,OH,Preble,"(TS) Construction complete, but not yet in commercial operation",2026-12,39.783546,-84.63412
+71022-OHMUS,OH - Marcy | Upper Sandusky 3 DG Solar,"CF OH Solar County Hwy 58 Upper Sandusky, LLC",Solar Photovoltaic,SUN,5,OH,Wyandot,"(TS) Construction complete, but not yet in commercial operation",2026-12,40.785898,-83.2712
+70939-OHMKR,OH - Marcy - Krugh,"CF OH Solar SR 309 Kenton, LLC",Solar Photovoltaic,SUN,3.1,OH,Hardin,"(TS) Construction complete, but not yet in commercial operation",2026-12,40.657065,-83.63918

@@ -6,6 +6,7 @@ queue_id,project_name,developer,technology,fuel,mw,state,county,status,proposed_
 64848-BEF1,"Bedington Energy Facility, LLC","Bedington Energy Facility, LLC",Solar Photovoltaic,SUN,100,WV,Berkeley,(L) Regulatory approvals pending. Not under construction,2028-10,39.531839,-77.88709
 70559-GEN1,Mammoth,MN8 Energy LLC,Solar Photovoltaic,SUN,86,WV,Kanawha,(L) Regulatory approvals pending. Not under construction,2028-12,38.20845,-81.30893
 70559-BESS1,Mammoth,MN8 Energy LLC,Batteries,MWH,70,WV,Kanawha,(L) Regulatory approvals pending. Not under construction,2029-06,38.20845,-81.30893
+70963-FC001,"Cologix - South Charleston, WV",Bloom Energy,Other Natural Gas,NG,25,WV,Kanawha,"(V) Under construction, more than 50 percent complete",2027-02,38.364597,-81.70546
 66870-DAVS,Davis Solar (WV),Monongahela Power Co,Solar Photovoltaic,SUN,11.5,WV,Tucker,(L) Regulatory approvals pending. Not under construction,2028-12,39.155005,-79.44334
 64171-1,Tygart Hydropower,"Agilitas Energy, Inc.",Conventional Hydroelectric,WAT,10,WV,Taylor,(L) Regulatory approvals pending. Not under construction,2029-01,39.279354,-80.00891
 64171-2,Tygart Hydropower,"Agilitas Energy, Inc.",Conventional Hydroelectric,WAT,10,WV,Taylor,(L) Regulatory approvals pending. Not under construction,2029-01,39.279354,-80.00891
