@@ -1,0 +1,20 @@
+# Queue Ledger
+
+> Free daily archive of US power-plant pipeline data: EIA-860M planned generators (public domain), CAISO and SPP queue reports, with the SHA-256 of every source file and a change log between releases.
+
+Source data: U.S. Energy Information Administration, Form EIA-860M (public domain). Preliminary data; check the raw file before relying on a row.
+
+## Key pages
+- [Pipeline overview](https://beingrealfrank.github.io/queue-ledger/findings.html): totals by technology and status
+- [Planned power plants by state](https://beingrealfrank.github.io/queue-ledger/state/): 51 pages with CSV downloads and RSS change feeds
+- [Planned projects by technology](https://beingrealfrank.github.io/queue-ledger/technology/)
+- [Top counties by planned capacity](https://beingrealfrank.github.io/queue-ledger/county/)
+- [Power plants expected online by month](https://beingrealfrank.github.io/queue-ledger/online/)
+- [100 largest planned projects](https://beingrealfrank.github.io/queue-ledger/largest.html)
+- [Delayed projects](https://beingrealfrank.github.io/queue-ledger/delayed.html)
+- [Monthly change reports](https://beingrealfrank.github.io/queue-ledger/changes/)
+- [EIA-860M status codes explained](https://beingrealfrank.github.io/queue-ledger/eia-860m-status-codes.html)
+
+## Data
+- [Repository with raw files and change logs](https://github.com/beingRealFrank/queue-ledger)
+- [Kaggle dataset](https://www.kaggle.com/datasets/beingrealfrank/us-power-plant-pipeline-eia-860m)
