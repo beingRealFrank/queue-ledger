@@ -1,19 +1,19 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "sources": {
   "caiso": {
    "events": 0,
-   "fetched_at": "2026-12-22T19:56:56+00:00",
+   "fetched_at": "2026-12-23T19:38:04+00:00",
    "new_content": true,
    "ok": true,
    "records": 2278,
-   "sha256": "5503209c9c8aaf5b9f9e97ccf26468f6c9ded30b5a7f031abc47efa8fdfec62b",
+   "sha256": "18d5b6ae0bc05f3037d5f7875e7bb23d47f22a9c6d27eb39c91c1ac8b0adfbbc",
    "url": "http://www.caiso.com/PublishedDocuments/PublicQueueReport.xlsx"
   },
   "eia860m": {
-   "events": 849,
-   "fetched_at": "2026-12-22T19:56:57+00:00",
-   "new_content": true,
+   "events": 0,
+   "fetched_at": "2026-12-23T19:38:05+00:00",
+   "new_content": false,
    "ok": true,
    "records": 40176,
    "sha256": "e2664fc5924c5d2600fe8ef52e9b0f59c1a4d65f7db347c94b80b1778a637fc5",
@@ -21,7 +21,7 @@
   },
   "spp": {
    "events": 0,
-   "fetched_at": "2026-12-22T19:56:55+00:00",
+   "fetched_at": "2026-12-23T19:38:03+00:00",
    "new_content": false,
    "ok": true,
    "records": 1018,
