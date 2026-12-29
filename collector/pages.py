@@ -562,6 +562,31 @@ if _idx:
     page(_t, f"{len(_ev)} planned US power projects slipped in the latest EIA-860M update. Delays by state, with the largest projects, owner and old and new operating month.", _b,
          {"@context": "https://schema.org", "@type": "Article", "headline": _t, "author": {"@type": "Person", "name": "Frank Gilroy"}, "datePublished": _day, "mainEntityOfPage": f"{SITE}delayed.html"}, "delayed.html")
     urls.append("delayed.html")
+    # B3: per-state delayed-project pages.
+    _bst = defaultdict(list)
+    for x in _ev: _bst[x["state"]].append(x)
+    _slinks = []
+    for s_, xs in sorted(_bst.items()):
+        if s_ not in STATES: continue
+        sn_ = STATES[s_]; xs = sorted(xs, key=_fm, reverse=True)
+        tm_ = sum(_fm(x) for x in xs); avg_ = sum(_mo(x["old"], x["new"]) for x in xs) / len(xs)
+        tt_ = f"Delayed power projects in {sn_}: {len(xs)} planned operating dates pushed later (EIA-860M, {_day})"
+        rws_ = "".join(f"<tr><td>{e(x['project_name'])}</td><td>{e(x['developer'])}</td><td>{e(x['technology'])}</td><td>{e(x['county'])}</td><td class=n data-v=\"{_fm(x)}\">{fmt_mw(_fm(x))}</td><td>{e(x['old'])}</td><td>{e(x['new'])}</td></tr>" for x in xs)
+        page(tt_, f"{len(xs)} planned power projects in {sn_} had their operating month moved later in the {_day} EIA-860M update, {fmt_mw(tm_)} MW, avg {avg_:.1f} months.",
+             f"<h1>Delayed power projects in {e(sn_)}</h1><p class=sub>{len(xs)} generators, {fmt_mw(tm_)} MW, average {avg_:.1f} months later, in the {e(_day)} EIA-860M update. "
+             f"<a href=\"../state/{s_}.html\">All planned plants in {e(sn_)}</a> · <a href=\"../delayed.html\">All states</a></p>"
+             f"<table class=sort><tr><th>Project</th><th>Owner</th><th>Technology</th><th>County</th><th class=n>MW</th><th>Was</th><th>Now</th></tr>{rws_}</table>",
+             {"@context": "https://schema.org", "@type": "Article", "headline": tt_, "author": {"@type": "Person", "name": "Frank Gilroy"}, "datePublished": _day}, f"delayed/{s_}.html")
+        urls.append(f"delayed/{s_}.html"); _slinks.append(s_)
+    if _slinks:
+        h_ = open(os.path.join(DOCS, "delayed.html")).read()
+        for s_ in _slinks:
+            _l = f' <a href="delayed/{s_}.html">(all {len(_bst[s_])})</a>'
+            if _l not in h_:
+                for _pat in (f'>{e(STATES[s_])}</a></td>', f'<td>{e(STATES[s_])}</td>'):
+                    if _pat in h_:
+                        h_ = h_.replace(_pat, _pat[:-5] + _l + '</td>', 1); break
+        open(os.path.join(DOCS, "delayed.html"), "w").write(h_)
 _cnt = Counter(code(r) for r in rows)
 _faq = [(c, STATUS_LABEL.get(c, c), _cnt.get(c, 0)) for c in STATUS_LABEL]
 _fl = "".join(f"<h2>({e(c)}) {e(l)}</h2><p>{n:,} planned generators currently carry this status code in the latest EIA-860M file.</p>" for c, l, n in _faq)
